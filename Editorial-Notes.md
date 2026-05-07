@@ -1,10 +1,10 @@
-# Wiki Editing Guide
+# Editorial Notes
 
 ## 基本方針
 
 この wiki は、Rogue V5 on Pyxel の設計意図を読む場所として使う。
 
-## Serious Edition
+## A Playable Critical Edition
 
 - 文体は学術寄りにする
 - 冗談を本文に混ぜない
@@ -12,9 +12,9 @@
 - Rogue 5.4.4 の挙動は C ソース、プロジェクト方針は DESIGN.md を参照する
 - 実装状況は README.md / TODO.md と矛盾させない
 
-## Funny Edition
+## Descend Again
 
-- Serious Edition と混ぜない
+- A Playable Critical Edition と混ぜない
 - キャッチーなコピーを許可する
 - ただしプロジェクトの実態と矛盾する宣伝はしない
 

@@ -1,4 +1,4 @@
-# Serious Edition Outline
+# Critical Edition Outline
 
 ## 1. はじめに
 
