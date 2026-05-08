@@ -12,6 +12,13 @@
 - Rogue 5.4.4 の挙動は C ソース、プロジェクト方針は DESIGN.md を参照する
 - 実装状況は README.md / TODO.md と矛盾させない
 
+## Proximity Message Log
+
+- 仕様の正本は `DESIGN.md` と実装に置く
+- wiki では思想、目的、先行事例との距離を説明する
+- 「世界初」は主張しない
+- 先行事例が見つかった場合は追記する
+
 ## Descend Again
 
 - A Playable Critical Edition と混ぜない
