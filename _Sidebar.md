@@ -1,0 +1,21 @@
+# Rogue V5 on Pyxel
+
+## 日本語
+
+- [Home](Home)
+- [プレイアブルな校訂版](Playable-Critical-Edition-ja)
+- [校訂版アウトライン](Critical-Edition-Outline-ja)
+- [近接メッセージログ](Proximity-Message-Log-ja)
+- [Descend Again](Descend-Again-ja)
+
+## English
+
+- [Home](Home)
+- [A Playable Critical Edition](Playable-Critical-Edition-en)
+- [Critical Edition Outline](Critical-Edition-Outline-en)
+- [Proximity Message Log](Proximity-Message-Log-en)
+- [Descend Again](Descend-Again-en)
+
+## Notes
+
+- [Editorial Notes](Editorial-Notes)

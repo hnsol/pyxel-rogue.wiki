@@ -1,16 +1,9 @@
 # Descend Again
 
-## Copy Draft
+## 日本語
 
-ローグを、ローグとして、もう一度ちゃんと遊ぶ。
+[Descend Again](Descend-Again-ja)
 
-便利すぎるUIはいらない。甘すぎる救済もいらない。だが現代の環境で起動し、ゲームパッドで操作でき、ブラウザでも動いてほしい。つまり、わがままな保存である。
+## English
 
-Rogue V5 on Pyxel は、古典を博物館のガラスケースに入れるのではなく、手元の端末で起動して、死んで、また潜るためのプロジェクトである。
-
-## Directions
-
-- キャッチコピー集
-- SteamDeck / Web で遊べる訴求
-- 「本物のローグをクリアしたと言える」コピー展開
-- 真面目版との差分を利用した紹介文
+[Descend Again](Descend-Again-en)

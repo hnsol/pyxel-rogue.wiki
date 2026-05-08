@@ -4,6 +4,14 @@
 
 この wiki は、Rogue V5 on Pyxel の設計意図を読む場所として使う。
 
+## Language Structure
+
+- Top-level topic pages without suffix are language selectors
+- Japanese pages use `-ja`
+- English pages use `-en`
+- Japanese is the source text unless a page says otherwise
+- English pages should track the same structure, but do not need to be literal translations
+
 ## A Playable Critical Edition
 
 - 文体は学術寄りにする
