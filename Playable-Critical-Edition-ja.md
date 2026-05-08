@@ -18,15 +18,35 @@ Rogue（1980）は、プロシージャル生成、パーマネントデス、�
 
 ## 1. Introduction
 
-TODO
+本稿は、Rogue V5 on Pyxel を「プレイアブルな校訂版」として位置づけるための設計論である。ここでいう校訂版とは、原資料を単に保管するだけでなく、現在の読者またはプレイヤーが、その資料に再び到達できる形へ整える営みを指す。Rogue 5.4.4 の場合、対象は紙面上の文字列ではなく、乱数、入力、視界、戦闘、空腹、未鑑定アイテム、死の不可逆性を含む実行中のふるまいである。したがって、本プロジェクトが保存しようとするものは、画面の見た目だけではなく、プレイヤーの判断を成立させるゲーム状態の構造である。
+
+事実として、Rogue は 1980 年に登場した、ASCII 表示、ランダム生成、ターン制、グリッド移動を特徴とする初期のコンピュータ RPG であり、RogueBasin は Rogue を「ジャンルを確立した」作品として整理している（[RogueBasin: Rogue](https://www.roguebasin.com/index.php/Rogue)）。また、Roguelike Gallery は Rogue V3、V4、V5 を含む歴史的ローグライクを保存・実行可能化する取り組みを行っており、Rogue が単一の記憶ではなく、複数の実行可能な版として扱われていることを示している（[Roguelike Gallery](https://rlgallery.org/)）。
+
+本プロジェクトの主張は、Rogue 5.4.4 を「Rogue という語の唯一の正解」として固定することではない。むしろ、拡散した Rogue 体験を論じるためには、どの版のどの挙動を参照しているのかを明示する必要がある、という立場に立つ。本リポジトリの README と DESIGN.md は、ゲームメカニクスの基準を Rogue 5.4.4 C ソースに置き、「Pyxel 版をクリアしたら、それは本物の Rogue 5.4.4 をクリアしたと言える」状態を目標としている。この基準は、外見上の類似ではなく、攻略判断に関わる挙動の同等性を重視するものである。
+
+以下、本稿では事実、推論、プロジェクト上の判断を分けて扱う。Rogue の公開年、版、既存の移植・アーカイブの存在は、外部資料やソースリポジトリに基づく事実として扱う。V5 系の設計意図や identify scroll の統合をめぐる評価は、版の変化から導かれる推論として扱う。Pyxel、難易度モード、表示 UI、テスト体系に関する記述は、本プロジェクトの設計判断として扱う。
 
 ## 2. Rogue and Its Sphere of Influence
 
-TODO
+Rogue の設計的な核は、ひとつの要素に還元できない。ランダム生成だけでも、パーマネントデスだけでも、ASCII 表示だけでも Rogue にはならない。Rogue の強度は、未知の地形、限られた資源、未鑑定アイテム、敵との接触、空腹、階層進行、帰還目標が、毎ターンの小さな判断として圧縮される点にある。RogueBasin は、Rogue がランダム生成された階層、テキストモード表示、単一キー入力を通じて後続のローグライクを定義したと説明している（[RogueBasin: Rogue](https://www.roguebasin.com/index.php/Rogue)）。
+
+この意味で、Rogue の影響は「似た画面を持つゲーム」だけに限定されない。Hack、NetHack、Moria、Angband、ADOM、Dungeon Crawl Stone Soup、Brogue などは、Rogue から続く直系ローグライクの文脈で語られる。一方、日本語圏では、Rogue Clone II 系の受容や不思議のダンジョン系の展開を通じて、Rogue 的な探索、未鑑定、死と再挑戦の構造が別の文化的経路をたどった。これらはすべて同一の系譜ではないが、Rogue が作った設計語彙が複数の環境で翻訳されてきた事例である。
+
+さらに、現代では「ローグライク」や「ローグライト」という語が、プロシージャル生成、死によるやり直し、ランごとのビルド変化といった、より抽象化された特徴の集合として使われることが多い。Berlin Interpretation は 2008 年の International Roguelike Development Conference で成立した定義として、ランダム生成、パーマデス、ターン制、グリッド制、探索と発見、資源管理などを高価値要素に挙げている（[Berlin Interpretation](https://www.roguebasin.com/index.php/Berlin_Interpretation)）。同時に同ページは、より広いゲーム文化では procedural content と permadeath の組み合わせとして語が使われがちであることも述べている。
+
+ここで重要なのは、Berlin Interpretation が Rogue そのものの挙動を保存する文書ではない、という点である。それはジャンル理解のための枠組みであり、原典の実装仕様ではない。本プロジェクトは、ジャンル語としての「ローグライク」を定義し直すものではない。むしろ、広く流通した語の背後にある具体的なゲーム、すなわち Rogue 5.4.4 のプレイ判断を、再び検証可能な対象として立ち上げることを目的とする。
 
 ## 3. Diffusion of the Original Experience
 
-TODO
+「Rogue を遊んだ」という経験は、歴史的には単一ではない。RogueBasin は Rogue が Unix で作られ、その後複数のプラットフォームへ移植されたと整理している（[RogueBasin: Rogue](https://www.roguebasin.com/index.php/Rogue)）。Roguelike Gallery が Rogue V3、V4、V5 を別々の展示対象として扱っていることも、Rogue が版差を持つ歴史的ソフトウェアであることを示している（[Roguelike Gallery](https://rlgallery.org/)）。GitHub 上の [Davidslv/rogue](https://github.com/Davidslv/rogue) は Rogue 5.4.4 のソースとして参照可能であり、本プロジェクトでは同系統の C ソースをローカルの `vendor/rogue544/` に置き、ゲームメカニクス確認の一次資料としている。
+
+日本語圏においては、この拡散はさらに複雑である。[Yozvox, HistoryOfRogue.txt](http://yozvox.web.fc2.com/HistoryOfRogue.txt) は、Rogue 5.1、5.3、商用分岐、Rogue Clone、Rogue Clone II、Rogue Clone III などの系譜を整理する二次資料であり、本プロジェクトではリンク切れや HTTP 到達不能への備えとして、出所、取得経路、ハッシュを記録した[保存コピーの来歴](https://github.com/hnsol/pyxel-rogue/blob/master/docs/sources/history-of-rogue/README.md)を保持している。ただし同資料は、Rogue 5.4.4 のゲームメカニクスを確定する一次資料ではない。本文で同資料に依拠する場合は、「同資料ではそのように整理されている」として扱う。
+
+Rogue Clone II 系については、鈴木維一郎氏のアーカイブと Rogue2.Official が、日本語版 Rogue Clone の継承経路を記録している（[Rogue_Archive.Official](https://github.com/suzukiiichiro/Rogue_Archive.Official), [Rogue2.Official](https://github.com/suzukiiichiro/Rogue2.Official)）。また jRogue の説明は、近年一般的な日本語版 Rogue が Rogue Clone II をベースにする一方、Rogue 5.4 系の日本語化は別の取り組みであること、さらに Rogue 5.4p 系にはカラー化や identify scroll の統合などの独自要素が含まれることを述べている（[jRogue](https://leopard-gecko.github.io/jrogue/)）。これらは、日本語圏で「Rogue」と呼ばれた体験が、原典 Rogue 5.4.4 と常に一致していたわけではないことを示す。
+
+この状況から導かれる推論は、原典体験の希薄化が単なる記憶の劣化ではなく、版、移植、クローン、ローカライズ、配布環境の重なりによって生じたということである。あるプレイヤーにとっての Rogue は Rogue 5.4.4 かもしれない。別のプレイヤーにとっては Rogue Clone II かもしれない。さらに別のプレイヤーにとっては、不思議のダンジョンや現代のローグライトを経由して想像された「Rogue 的なもの」かもしれない。
+
+したがって、本プロジェクトが Rogue 5.4.4 を参照点として明示することには、二つの意味がある。第一に、実装上の検証対象を固定することで、ゲームメカニクスの議論を曖昧な印象論から切り離すこと。第二に、Rogue Clone II や Rogue 5.4p、日本語移植、現代派生作品との違いを、価値判断ではなく比較可能な差分として扱うこと。この立場は、他の版を否定するものではない。むしろ、複数の Rogue 体験を正確に並べるために、ひとつの底本を明示する作業である。
 
 ## 4. Design Principles of This Project
 

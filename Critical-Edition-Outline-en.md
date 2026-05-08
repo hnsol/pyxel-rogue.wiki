@@ -1,10 +1,14 @@
 # Critical Edition Outline
 
+Status: Chapters 1-3 have been drafted. Chapters 4 and later are not yet drafted.
+
 ## 1. Introduction
 
 1.1 Historical position of Rogue (1980)  
 1.2 Problem statement of this project  
 1.3 Structure of the essay
+
+Drafted.
 
 ## 2. Rogue and Its Sphere of Influence
 
@@ -14,12 +18,16 @@
 2.4 Cross-genre influence  
 2.5 Diffusion of the term "roguelike" and the Berlin Interpretation
 
+Drafted.
+
 ## 3. Diffusion of the Original Experience
 
 3.1 Diversity of what has been called "Rogue"  
 3.2 Attempts to identify a canon and their preservation risk  
 3.3 Reverse projection from derivative genres  
 3.4 Physical and technical access barriers
+
+Drafted.
 
 ## 4. Project Design Principles
 
