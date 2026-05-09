@@ -31,7 +31,7 @@ Drafted.
 
 ## 4. Project Design Principles
 
-4.1 Rogue 5.4.4 as canonical reference  
+4.1 Rogue 5.4.4 as verifiable base text  
 4.2 Fidelity policy and scope  
 4.3 Position relative to existing reimplementations
 
