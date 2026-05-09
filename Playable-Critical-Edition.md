@@ -1,8 +1,8 @@
-# Rogueの遊べる校訂復刻 / A Playable Critical Edition
+# Rogue V5の遊べる校訂復刻 / A Playable Critical Edition
 
 ## 日本語
 
-[Rogueの遊べる校訂復刻](Playable-Critical-Edition-ja)
+[Rogue V5の遊べる校訂復刻](Playable-Critical-Edition-ja)
 
 ## English
 

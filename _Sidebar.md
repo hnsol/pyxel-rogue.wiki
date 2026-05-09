@@ -3,7 +3,7 @@
 ## 日本語
 
 - [Home](Home)
-- [Rogueの遊べる校訂復刻](Playable-Critical-Edition-ja)
+- [Rogue V5の遊べる校訂復刻](Playable-Critical-Edition-ja)
 - [校訂版アウトライン](Critical-Edition-Outline-ja)
 - [近接メッセージログ](Proximity-Message-Log-ja)
 - [Descend Again](Descend-Again-ja)
