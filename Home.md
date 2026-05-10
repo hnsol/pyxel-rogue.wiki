@@ -10,6 +10,7 @@ This wiki collects the design intent, implementation policy, and cultural contex
 - [校訂版アウトライン](Critical-Edition-Outline-ja)
 - [近接メッセージログ](Proximity-Message-Log-ja)
 - [Descend Again](Descend-Again-ja)
+- [中野修一「@マークは史上最大のキャラクター」読書ノート](At-Mark-Is-the-Greatest-Character-ja)
 
 ## English
 

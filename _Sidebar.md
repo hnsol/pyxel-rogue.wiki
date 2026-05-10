@@ -7,6 +7,7 @@
 - [校訂版アウトライン](Critical-Edition-Outline-ja)
 - [近接メッセージログ](Proximity-Message-Log-ja)
 - [Descend Again](Descend-Again-ja)
+- [@マーク読書ノート](At-Mark-Is-the-Greatest-Character-ja)
 
 ## English
 
