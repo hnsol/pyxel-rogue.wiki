@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Rogue V5 on Pyxel は、Rogue 5.4.4 のゲームメカニクスを保存しながら、現代のブラウザ、携帯機、SteamDeck 相当の画面で読める形へ表示層を移植する。その代表的な表示手法が Proximity Message Log である。
+Rogue V5 on Pyxel は、Rogue 5.4.4 のゲームメカニクスを保存しながら、現代のブラウザ、携帯機、Steam Deck 相当の画面で読める形へ表示層を移植する。その代表的な表示手法が Proximity Message Log である。
 
 このページでは、下部固定ログを廃止し、ダンジョン表示上に一時メッセージを配置する理由、アルゴリズム、制約、先行事例との距離を整理する。
 

@@ -11,6 +11,6 @@ Rogue V5 on Pyxel is not a glass case for a classic. It is a way to launch it, d
 ## Directions
 
 - Taglines
-- SteamDeck / Web playability
+- Steam Deck / Web playability
 - "If you clear this, you cleared Rogue" messaging
 - Contrast with A Playable Critical Edition

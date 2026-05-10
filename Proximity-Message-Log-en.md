@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Rogue V5 on Pyxel preserves the game mechanics of Rogue 5.4.4 while adapting the display layer for modern browsers, handheld devices, and SteamDeck-like screens. Proximity Message Log is one of the representative display techniques developed for that purpose.
+Rogue V5 on Pyxel preserves the game mechanics of Rogue 5.4.4 while adapting the display layer for modern browsers, handheld devices, and Steam Deck-like screens. Proximity Message Log is one of the representative display techniques developed for that purpose.
 
 This page describes why the fixed bottom log was removed, how temporary messages are placed on top of the dungeon view, and how this approach relates to adjacent UI techniques.
 
