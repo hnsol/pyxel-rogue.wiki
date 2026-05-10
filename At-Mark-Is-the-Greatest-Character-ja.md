@@ -10,7 +10,7 @@
 - 著者: 中野修一
 - 掲載誌: Oh!X 1988年10月号
 - 掲載範囲: pp.54-56
-- 関連リンク: [Oh!X 1988 10 - Internet Archive](https://archive.org/details/OhX_1988-10/mode/2up)
+- 関連リンク: [Oh!X 1988 10 - Internet Archive](https://archive.org/details/OhX_1988-10/page/n55/mode/2up)
 - 関連メモ: [自由研究｜『＠マークは史上最大のキャラクター』 by 中野修一氏](https://masatler.hatenablog.com/entry/2021/07/16/113041)
 
 この wiki で参照している内容は、Internet Archive 掲載号をOCRし、手元で校正した作業メモに基づく。作業メモは公開しない。確認用の SHA-256 は次の通り。
@@ -43,9 +43,9 @@ Rogue を知らない人にとって、`@` はただの記号に見える。だ�
 
 Rogue V5 をクリアしたと言える状態を目指すとは、最終画面だけを再現することではない。その前に積み重なる失敗、迷い、識別、空腹、退却、偶然を、攻略判断として成立させることである。
 
-## Descend Again への接続
+## Rogue V5をもう一度潜るために
 
-[Descend Again](Descend-Again-ja) は、Rogue V5 をもう一度潜るためのページである。中野氏の記事は、そこに置かれた個人的な原点である。
+[Rogue V5をもう一度潜るために](Descend-Again-ja) は、Rogue V5 をもう一度潜るためのページである。中野氏の記事は、そこに置かれた個人的な原点である。
 
 古い雑誌記事を懐かしむためだけなら、このページは要らない。だが、そこに書かれていた `@` の見方は、現在の制作にも直接つながっている。Rogue V5 on Pyxel は、Rogue を説明し直すためだけでなく、もう一度その判断の中へ戻るために作られている。
 

@@ -9,7 +9,7 @@ This wiki collects the design intent, implementation policy, and cultural contex
 - [Rogue V5の遊べる校訂復刻](Playable-Critical-Edition-ja)
 - [校訂版アウトライン](Critical-Edition-Outline-ja)
 - [近接メッセージログ](Proximity-Message-Log-ja)
-- [Descend Again](Descend-Again-ja)
+- [Rogue V5をもう一度潜るために](Descend-Again-ja)
 - [中野修一「@マークは史上最大のキャラクター」読書ノート](At-Mark-Is-the-Greatest-Character-ja)
 
 ## English

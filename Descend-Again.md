@@ -1,8 +1,8 @@
-# Descend Again
+# Rogue V5をもう一度潜るために / Descend Again
 
 ## 日本語
 
-[Descend Again](Descend-Again-ja)
+[Rogue V5をもう一度潜るために](Descend-Again-ja)
 
 ## English
 
