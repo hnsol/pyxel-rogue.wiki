@@ -7,7 +7,6 @@
 - [校訂版アウトライン](Critical-Edition-Outline-ja)
 - [近接メッセージログ](Proximity-Message-Log-ja)
 - [ライフワークとしてのRogue](Rogue-as-Life-Work-ja)
-- [@マーク読書ノート](At-Mark-Is-the-Greatest-Character-ja)
 
 ## English
 
