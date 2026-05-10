@@ -8,7 +8,7 @@ When I became a university student and could get hold of PDS software, I played 
 
 In graduate school, the Japanese Rogue Clone II became playable on both Mac and MS-DOS. I made it fairly popular in the lab, and whenever I went to see I-san, he seemed to be playing Rogue Clone. I think I made it to around level 15. I saw a dragon once, and was killed instantly. We often talked about strategy, but a few people could only get so far, and the Amulet of Yendor remained far away.
 
-And so I swore that clearing Rogue, that is, bringing back the Amulet of Yendor [\[6\]](#ref-6), would be my life work.
+And so I swore that clearing Rogue, that is, bringing back the Amulet of Yendor [\[3\]](#ref-3), would be my life work.
 
 ## Rogue Training Continued
 
@@ -24,7 +24,7 @@ Roguelikes and roguelites also appeared in great numbers. Dead Cells gave me a r
 
 But what always remained in my mind was the life work: to clear Rogue. Gradually, one question grew larger. Which Rogue would I have to clear before I could say that I had cleared Rogue?
 
-Around the time of COVID, it suddenly occurred to me: I should compile and play the original Rogue myself. I did not know C, so I ran make anyway. A lot of error messages appeared. I looked them up one by one, and started reading the C source [\[3\]](#ref-3).
+Around the time of COVID, it suddenly occurred to me: I should compile and play the original Rogue myself. I did not know C, so I ran make anyway. A lot of error messages appeared. I looked them up one by one, and started reading the C source [\[4\]](#ref-4).
 
 Rogue was buried in ancient transmission, and I learned that identifying "the real Rogue" was a very difficult problem. Roughly speaking, there were V3, V4, V5 and their descendants, as well as Clone II and Clone III. If I had to choose one standard, it would probably be V5. It was almost archaeology.
 
@@ -42,7 +42,7 @@ If so, I have to do it while I can. Otherwise, on my deathbed, I might squeeze o
 
 ## Descending on Steam Deck
 
-Thankfully, both the English 5.4.4 version [\[4\]](#ref-4) and the Japanese 5.4-line version [\[5\]](#ref-5) can be installed with Homebrew.
+Thankfully, both the English 5.4.4 version [\[5\]](#ref-5) and the Japanese 5.4-line version [\[6\]](#ref-6) can be installed with Homebrew.
 
 But I do not play games on a personal computer. I do not feel I can make it through a long campaign that way.
 
@@ -64,10 +64,10 @@ But if I ever complete this life work, how am I supposed to live after that?
 
 <a id="ref-2"></a>[2] [NetHack](https://www.nethack.org/)
 
-<a id="ref-3"></a>[3] Rogue 5.4.4 source archive: [Davidslv/rogue](https://github.com/Davidslv/rogue)
+<a id="ref-3"></a>[3] Japanese translation of the Rogue 5.4.4 manual: [A Guide to the Dungeons of Doom](https://www.nakajim.net/rogue/roguejp.html)
 
-<a id="ref-4"></a>[4] English Rogue 5.4.4: [Homebrew Formulae: rogue](https://formulae.brew.sh/formula/rogue)
+<a id="ref-4"></a>[4] Rogue 5.4.4 source archive: [Davidslv/rogue](https://github.com/Davidslv/rogue)
 
-<a id="ref-5"></a>[5] Japanese Rogue 5.4-line version: [jRogue for macOS](https://leopard-gecko.github.io/jrogue/)
+<a id="ref-5"></a>[5] English Rogue 5.4.4: [Homebrew Formulae: rogue](https://formulae.brew.sh/formula/rogue)
 
-<a id="ref-6"></a>[6] Japanese translation of the Rogue 5.4.4 manual: [A Guide to the Dungeons of Doom](https://www.nakajim.net/rogue/roguejp.html)
+<a id="ref-6"></a>[6] Japanese Rogue 5.4-line version: [jRogue for macOS](https://leopard-gecko.github.io/jrogue/)
