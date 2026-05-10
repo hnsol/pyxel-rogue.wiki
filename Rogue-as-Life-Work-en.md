@@ -1,5 +1,7 @@
 # Rogue as a Life Work
 
+![Rogue as a Life Work header illustration](images/rogue-as-life-work-en.jpg)
+
 Rogue had been an object of longing for a very long time.
 
 I first learned of it when I was in junior high school. Shuichi Nakano's magnificent article [\[1\]](#ref-1) hit me like lightning, and I was completely stunned by it. But at the time, Rogue was not something a junior high school student could actually play. I tried every route I could think of. None of them worked.
