@@ -8,11 +8,12 @@
 
 ![はじめての探索カード](Beginner-Guide-ja.svg)
 
-<div style="margin: 32px 0; padding: 24px 28px; border: 1px solid #d7c8a7; border-left: 8px solid #b0322c; border-radius: 10px; background: #fbf7eb;">
-<div style="font-size: 1.35em; font-weight: 700; color: #2c2922; margin-bottom: 10px;">ここから先はネタバレです</div>
-<div style="font-size: 1.02em; color: #4f493f; line-height: 1.7;">フロア別の怪物、ドロップ期待値、アイテム効果など、探索中に自分で知る楽しみがある情報を含みます。</div>
-<div style="font-size: 0.95em; color: #8a8375; line-height: 1.7; margin-top: 8px;">まず自力で遊びたい場合は、ここで引き返しても大丈夫です。</div>
-</div>
+> [!WARNING]
+> **ここから先はネタバレです**
+>
+> フロア別の怪物、ドロップ期待値、アイテム効果など、探索中に自分で知る楽しみがある情報を含みます。
+>
+> まず自力で遊びたい場合は、ここで引き返しても大丈夫です。
 
 ## フロア別モンスター出現率
 
