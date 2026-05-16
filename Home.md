@@ -1,11 +1,12 @@
 # Rogue V5 on Pyxel Wiki
 
-Rogue V5 on Pyxel の設計意図、実装方針、文化的背景をまとめる場所。
+Rogue V5 on Pyxel の攻略情報、設計意図、実装方針、文化的背景をまとめる場所。
 
-This wiki collects the design intent, implementation policy, and cultural context of Rogue V5 on Pyxel.
+This wiki collects game-guide data, design intent, implementation policy, and cultural context for Rogue V5 on Pyxel.
 
 ## 日本語
 
+- [攻略ガイド](Game-Guide-ja)
 - [Rogue V5の遊べる校訂復刻](Playable-Critical-Edition-ja)
 - [校訂版アウトライン](Critical-Edition-Outline-ja)
 - [近接メッセージログ](Proximity-Message-Log-ja)
@@ -13,6 +14,7 @@ This wiki collects the design intent, implementation policy, and cultural contex
 
 ## English
 
+- [Game Guide](Game-Guide-en)
 - [A Playable Critical Edition](Playable-Critical-Edition-en)
 - [Critical Edition Outline](Critical-Edition-Outline-en)
 - [Proximity Message Log](Proximity-Message-Log-en)

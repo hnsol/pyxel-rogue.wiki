@@ -2,7 +2,10 @@
 
 ## 日本語
 
-- [Home](Home)
+### 攻略情報
+- [攻略ガイド](Game-Guide-ja)
+
+### プロジェクトについて
 - [Rogue V5の遊べる校訂復刻](Playable-Critical-Edition-ja)
 - [校訂版アウトライン](Critical-Edition-Outline-ja)
 - [近接メッセージログ](Proximity-Message-Log-ja)
@@ -10,12 +13,14 @@
 
 ## English
 
-- [Home](Home)
+### Game Guide
+- [Game Guide](Game-Guide-en)
+
+### About the Project
 - [A Playable Critical Edition](Playable-Critical-Edition-en)
 - [Critical Edition Outline](Critical-Edition-Outline-en)
 - [Proximity Message Log](Proximity-Message-Log-en)
 - [Rogue as a Life Work](Rogue-as-Life-Work-en)
 
 ## Notes
-
 - [Editorial Notes](Editorial-Notes)
