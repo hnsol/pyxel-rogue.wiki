@@ -8,9 +8,11 @@ Learn the few actions that prevent early confusion.
 
 ![First exploration card](Beginner-Guide-en.svg)
 
-## Spoiler Warning
-
-The sections below include monster floors, drop expectations, and item effects that you may prefer to discover during play.
+<div style="margin: 32px 0; padding: 24px 28px; border: 1px solid #d7c8a7; border-left: 8px solid #b0322c; border-radius: 10px; background: #fbf7eb;">
+<div style="font-size: 1.35em; font-weight: 700; color: #2c2922; margin-bottom: 10px;">Spoiler Warning</div>
+<div style="font-size: 1.02em; color: #4f493f; line-height: 1.7;">The sections below include monster floors, drop expectations, and item effects that you may prefer to discover during play.</div>
+<div style="font-size: 0.95em; color: #8a8375; line-height: 1.7; margin-top: 8px;">If you want a first blind run, this is a good place to stop.</div>
+</div>
 
 ## Monster Appearance by Floor
 
