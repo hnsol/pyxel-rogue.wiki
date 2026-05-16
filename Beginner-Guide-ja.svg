@@ -10,66 +10,66 @@
 <text x="84" y="105" font-family="serif" font-size="46" fill="#27241e">はじめての探索</text>
 <text x="1356" y="103" text-anchor="end" font-family="serif" font-size="24" font-style="italic" fill="#a23631">Rogue V5</text>
 <text x="84" y="162" font-family="sans-serif" font-size="20" fill="#777065">詰まりやすい操作だけ覚える。</text>
-<rect x="84" y="198" width="408" height="430" rx="14" fill="#fffaf0" stroke="#ded4bf" stroke-width="2"/>
-<text x="108" y="240" font-family="sans-serif" font-size="18" font-weight="700" fill="#b0322c">01</text>
-<text x="154" y="242" font-family="sans-serif" font-size="24" font-weight="700" fill="#2c2922">まず覚える操作</text>
-<line x1="108" y1="264" x2="468" y2="264" stroke="#ded4bf" stroke-width="2"/>
-<text x="108" y="298" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">MOVE</text>
-<text x="189" y="298" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">D-pad</text>
-<text x="189" y="322" font-family="sans-serif" font-size="16" fill="#5e574c">8方向に移動。敵に向かえば攻撃。</text>
-<text x="108" y="347" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">ACTION</text>
-<text x="189" y="347" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">A</text>
-<text x="189" y="371" font-family="sans-serif" font-size="16" fill="#5e574c">決定、拾う、階段を使う。</text>
-<text x="108" y="396" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">RUN</text>
-<text x="189" y="396" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">B長押し + D-pad</text>
-<text x="189" y="420" font-family="sans-serif" font-size="16" fill="#5e574c">長い通路をラクに進む。</text>
-<text x="108" y="445" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">SEARCH</text>
-<text x="189" y="445" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">Select+B</text>
-<text x="189" y="469" font-family="sans-serif" font-size="16" fill="#5e574c">周囲8マスを探す。隠し扉・罠を見つける。</text>
-<text x="108" y="494" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">WAIT</text>
-<text x="189" y="494" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">A+B</text>
-<text x="189" y="518" font-family="sans-serif" font-size="16" fill="#5e574c">1ターン足踏み。安全ならHP回復待ち。</text>
-<text x="108" y="543" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">INFO</text>
-<text x="189" y="543" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">Select</text>
-<text x="189" y="567" font-family="sans-serif" font-size="16" fill="#5e574c">持ちもの、Log、設定、ヘルプを開く。</text>
-<rect x="518" y="198" width="408" height="430" rx="14" fill="#fffaf0" stroke="#ded4bf" stroke-width="2"/>
-<text x="542" y="240" font-family="sans-serif" font-size="18" font-weight="700" fill="#b0322c">02</text>
-<text x="588" y="242" font-family="sans-serif" font-size="24" font-weight="700" fill="#2c2922">詰まったら</text>
-<line x1="542" y1="264" x2="902" y2="264" stroke="#ded4bf" stroke-width="2"/>
-<circle cx="550" cy="291" r="5" fill="#b0322c"/>
-<text x="568" y="298" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">出口がない</text>
-<text x="568" y="323" font-family="sans-serif" font-size="16" fill="#5e574c">壁沿いを歩き、怪しい場所で Select+B を数回。</text>
-<text x="568" y="347" font-family="sans-serif" font-size="16" fill="#8a8375">1回で見つからないことは普通。</text>
-<circle cx="550" cy="369" r="5" fill="#b0322c"/>
-<text x="568" y="376" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">通路が行き止まり</text>
-<text x="568" y="401" font-family="sans-serif" font-size="16" fill="#5e574c">先端や近くの壁を探す。</text>
-<text x="568" y="425" font-family="sans-serif" font-size="16" fill="#8a8375">隠し扉で続くことがある。</text>
-<circle cx="550" cy="447" r="5" fill="#b0322c"/>
-<text x="568" y="454" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">階段が見つからない</text>
-<text x="568" y="479" font-family="sans-serif" font-size="16" fill="#5e574c">未探索の部屋、隠し扉、隠し通路を疑う。</text>
-<text x="568" y="503" font-family="sans-serif" font-size="16" fill="#8a8375">歩ける外周をもう一度なぞる。</text>
-<circle cx="550" cy="525" r="5" fill="#b0322c"/>
-<text x="568" y="532" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">HPが減った</text>
-<text x="568" y="557" font-family="sans-serif" font-size="16" fill="#5e574c">敵が来ない場所で A+B。</text>
-<text x="568" y="581" font-family="sans-serif" font-size="16" fill="#8a8375">空腹が進むので待ちすぎない。</text>
-<rect x="952" y="198" width="408" height="430" rx="14" fill="#fffaf0" stroke="#ded4bf" stroke-width="2"/>
-<text x="976" y="240" font-family="sans-serif" font-size="18" font-weight="700" fill="#b0322c">03</text>
-<text x="1022" y="242" font-family="sans-serif" font-size="24" font-weight="700" fill="#2c2922">最初の方針</text>
-<line x1="976" y1="264" x2="1336" y2="264" stroke="#ded4bf" stroke-width="2"/>
-<circle cx="984" cy="291" r="5" fill="#b0322c"/>
-<text x="1002" y="298" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">1階</text>
-<text x="1002" y="323" font-family="sans-serif" font-size="16" fill="#5e574c">見えるものは拾う。戦闘・拾得・階段に慣れる。</text>
-<text x="1002" y="347" font-family="sans-serif" font-size="16" fill="#8a8375">まず流れを覚える。</text>
-<circle cx="984" cy="369" r="5" fill="#b0322c"/>
-<text x="1002" y="376" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">薬と巻物</text>
-<text x="1002" y="401" font-family="sans-serif" font-size="16" fill="#5e574c">安全な時に試す。結果は Select の Log で確認。</text>
-<text x="1002" y="425" font-family="sans-serif" font-size="16" fill="#8a8375">外見はプレイごとに変わる。</text>
-<circle cx="984" cy="447" r="5" fill="#b0322c"/>
-<text x="1002" y="454" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">走る</text>
-<text x="1002" y="479" font-family="sans-serif" font-size="16" fill="#5e574c">長い直線を少ない入力で進む。</text>
-<text x="1002" y="503" font-family="sans-serif" font-size="16" fill="#8a8375">止まったら周囲を確認。</text>
-<circle cx="984" cy="525" r="5" fill="#b0322c"/>
-<text x="1002" y="532" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">探す</text>
-<text x="1002" y="557" font-family="sans-serif" font-size="16" fill="#5e574c">行き止まりや部屋の壁で使う。</text>
-<text x="1002" y="581" font-family="sans-serif" font-size="16" fill="#8a8375">ターンと食料を使う。</text>
+<rect x="84" y="184" width="408" height="410" rx="14" fill="#fffaf0" stroke="#ded4bf" stroke-width="2"/>
+<text x="108" y="226" font-family="sans-serif" font-size="18" font-weight="700" fill="#b0322c">01</text>
+<text x="154" y="228" font-family="sans-serif" font-size="24" font-weight="700" fill="#2c2922">まず覚える操作</text>
+<line x1="108" y1="250" x2="468" y2="250" stroke="#ded4bf" stroke-width="2"/>
+<text x="108" y="284" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">MOVE</text>
+<text x="189" y="284" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">D-pad</text>
+<text x="189" y="307" font-family="sans-serif" font-size="15" fill="#5e574c">8方向に移動。敵に向かえば攻撃。</text>
+<text x="108" y="330" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">ACTION</text>
+<text x="189" y="330" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">A</text>
+<text x="189" y="353" font-family="sans-serif" font-size="15" fill="#5e574c">決定、拾う、階段を使う。</text>
+<text x="108" y="376" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">RUN</text>
+<text x="189" y="376" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">B長押し + D-pad</text>
+<text x="189" y="399" font-family="sans-serif" font-size="15" fill="#5e574c">長い通路をラクに進む。</text>
+<text x="108" y="422" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">SEARCH</text>
+<text x="189" y="422" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">Select+B</text>
+<text x="189" y="445" font-family="sans-serif" font-size="15" fill="#5e574c">周囲8マスを探す。隠し扉・罠を見つける。</text>
+<text x="108" y="468" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">WAIT</text>
+<text x="189" y="468" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">A+B</text>
+<text x="189" y="491" font-family="sans-serif" font-size="15" fill="#5e574c">1ターン足踏み。安全ならHP回復待ち。</text>
+<text x="108" y="514" font-family="sans-serif" font-size="15" font-weight="700" fill="#a23631">INFO</text>
+<text x="189" y="514" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">Select</text>
+<text x="189" y="537" font-family="sans-serif" font-size="15" fill="#5e574c">持ちもの、Log、設定、ヘルプを開く。</text>
+<rect x="518" y="184" width="408" height="410" rx="14" fill="#fffaf0" stroke="#ded4bf" stroke-width="2"/>
+<text x="542" y="226" font-family="sans-serif" font-size="18" font-weight="700" fill="#b0322c">02</text>
+<text x="588" y="228" font-family="sans-serif" font-size="24" font-weight="700" fill="#2c2922">詰まったら</text>
+<line x1="542" y1="250" x2="902" y2="250" stroke="#ded4bf" stroke-width="2"/>
+<circle cx="550" cy="277" r="5" fill="#b0322c"/>
+<text x="568" y="284" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">出口がない</text>
+<text x="568" y="308" font-family="sans-serif" font-size="15" fill="#5e574c">壁沿いを歩き、怪しい場所で Select+B を数回。</text>
+<text x="568" y="330" font-family="sans-serif" font-size="15" fill="#8a8375">1回で見つからないことは普通。</text>
+<circle cx="550" cy="349" r="5" fill="#b0322c"/>
+<text x="568" y="356" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">通路が行き止まり</text>
+<text x="568" y="380" font-family="sans-serif" font-size="15" fill="#5e574c">先端や近くの壁を探す。</text>
+<text x="568" y="402" font-family="sans-serif" font-size="15" fill="#8a8375">隠し扉で続くことがある。</text>
+<circle cx="550" cy="421" r="5" fill="#b0322c"/>
+<text x="568" y="428" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">階段が見つからない</text>
+<text x="568" y="452" font-family="sans-serif" font-size="15" fill="#5e574c">未探索の部屋、隠し扉、隠し通路を疑う。</text>
+<text x="568" y="474" font-family="sans-serif" font-size="15" fill="#8a8375">歩ける外周をもう一度なぞる。</text>
+<circle cx="550" cy="493" r="5" fill="#b0322c"/>
+<text x="568" y="500" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">HPが減った</text>
+<text x="568" y="524" font-family="sans-serif" font-size="15" fill="#5e574c">敵が来ない場所で A+B。</text>
+<text x="568" y="546" font-family="sans-serif" font-size="15" fill="#8a8375">空腹が進むので待ちすぎない。</text>
+<rect x="952" y="184" width="408" height="410" rx="14" fill="#fffaf0" stroke="#ded4bf" stroke-width="2"/>
+<text x="976" y="226" font-family="sans-serif" font-size="18" font-weight="700" fill="#b0322c">03</text>
+<text x="1022" y="228" font-family="sans-serif" font-size="24" font-weight="700" fill="#2c2922">最初の方針</text>
+<line x1="976" y1="250" x2="1336" y2="250" stroke="#ded4bf" stroke-width="2"/>
+<circle cx="984" cy="277" r="5" fill="#b0322c"/>
+<text x="1002" y="284" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">1階</text>
+<text x="1002" y="308" font-family="sans-serif" font-size="15" fill="#5e574c">見えるものは拾う。戦闘・拾得・階段に慣れる。</text>
+<text x="1002" y="330" font-family="sans-serif" font-size="15" fill="#8a8375">まず流れを覚える。</text>
+<circle cx="984" cy="349" r="5" fill="#b0322c"/>
+<text x="1002" y="356" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">薬と巻物</text>
+<text x="1002" y="380" font-family="sans-serif" font-size="15" fill="#5e574c">安全な時に試す。結果は Select の Log で確認。</text>
+<text x="1002" y="402" font-family="sans-serif" font-size="15" fill="#8a8375">外見はプレイごとに変わる。</text>
+<circle cx="984" cy="421" r="5" fill="#b0322c"/>
+<text x="1002" y="428" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">走る</text>
+<text x="1002" y="452" font-family="sans-serif" font-size="15" fill="#5e574c">長い直線を少ない入力で進む。</text>
+<text x="1002" y="474" font-family="sans-serif" font-size="15" fill="#8a8375">止まったら周囲を確認。</text>
+<circle cx="984" cy="493" r="5" fill="#b0322c"/>
+<text x="1002" y="500" font-family="sans-serif" font-size="20" font-weight="700" fill="#2c2922">探す</text>
+<text x="1002" y="524" font-family="sans-serif" font-size="15" fill="#5e574c">行き止まりや部屋の壁で使う。</text>
+<text x="1002" y="546" font-family="sans-serif" font-size="15" fill="#8a8375">ターンと食料を使う。</text>
 </svg>
