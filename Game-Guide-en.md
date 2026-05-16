@@ -12,27 +12,13 @@ K: kestrel, E: emu, B: bat, S: snake, H: hobgoblin, I: ice monster, R: rattlesna
 
 ## Drop Rate Reference
 
-Theoretical expected values including normal floor drops and treasure rooms. Monster-carried items and simulation are not included.
+Theoretical expected values including normal floor drops and treasure rooms. Monster-carried items and simulation are not included. Per-floor and cumulative values are summarized in the figure.
 
 ![Drop rate reference](Drop-Rate-Reference-en.svg)
 
-### Cumulative on Arrival
-
-| Floor | Weapon | Armor | Scroll | Potion | Ring | Stick | Subtotal | Food | GOLD |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Floor 2 | 0.2 | 0.2 | 1.3 | 0.9 | 0.1 | 0.1 | 3.5 | 0.6 | 118.1 |
-| Floor 3 | 0.5 | 0.5 | 2.5 | 1.8 | 0.3 | 0.3 | 7.0 | 1.1 | 255.0 |
-| Floor 4 | 0.7 | 0.7 | 3.8 | 2.7 | 0.4 | 0.4 | 10.5 | 1.7 | 410.6 |
-| Floor 5 | 1.0 | 1.0 | 5.0 | 3.6 | 0.6 | 0.6 | 14.1 | 2.4 | 585.0 |
-| Floor 6 | 1.2 | 1.2 | 6.2 | 4.5 | 0.7 | 0.7 | 17.6 | 3.0 | 778.1 |
-| Floor 7 | 1.5 | 1.5 | 7.5 | 5.4 | 0.8 | 0.8 | 21.1 | 3.7 | 990.0 |
-| Floor 8 | 1.7 | 1.7 | 8.7 | 6.3 | 1.0 | 1.0 | 24.6 | 4.3 | 1220.6 |
-| Floor 9 | 1.9 | 1.9 | 9.9 | 7.2 | 1.1 | 1.1 | 28.1 | 4.9 | 1470.0 |
-| Floor 10 | 2.2 | 2.2 | 11.2 | 8.1 | 1.2 | 1.2 | 31.6 | 5.6 | 1738.1 |
-
 ## Weapons from Weak to Strong
 
-Sorted from lower to higher expected damage within each role. Japanese names are shown for reference.
+Sorted from lower to higher expected damage within each role. Thrown weapons use thrown average damage. Japanese names are shown for reference.
 
 | Role | Name | Japanese | Melee | Thrown | Melee avg | Thrown avg | Chance | Worth |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -41,9 +27,9 @@ Sorted from lower to higher expected damage within each role. Japanese names are
 | melee | long sword | 長い剣 | 3x4 | 1x2 | 7.5 | 1.5 | 11% | 15 |
 | melee | two-handed sword | 大きな剣 | 4x4 | 1x2 | 10.0 | 1.5 | 10% | 75 |
 | throw | dart | 投げ矢 | 1x1 | 1x3 | 1.0 | 2.0 | 12% | 2 |
-| throw | shuriken | 手裏剣 | 1x2 | 2x4 | 1.5 | 5.0 | 12% | 5 |
 | throw | dagger | 短剣 | 1x6 | 1x4 | 3.5 | 2.5 | 8% | 3 |
 | throw | spear | 槍 | 2x3 | 1x6 | 4.0 | 3.5 | 12% | 5 |
+| throw | shuriken | 手裏剣 | 1x2 | 2x4 | 1.5 | 5.0 | 12% | 5 |
 | missile | arrow | 矢 | 1x1 | 2x3 | 1.0 | 4.0 | 12% | 1 |
 
 ## Armors from Weak to Strong
