@@ -4,60 +4,17 @@ This page is generated from the game source tables, so the values track the curr
 
 ## Monster Appearance by Floor
 
-Theoretical values from Rogue 5.4.4 `randmonster()` and `LEVEL_MONSTERS`. The full matrix is shown as an image, followed by compact top candidates.
+Theoretical values from Rogue 5.4.4 `randmonster()` and `LEVEL_MONSTERS`.
 
 ![Monster appearance heatmap](Monster-Appearance-en.svg)
 
 K: kestrel, E: emu, B: bat, S: snake, H: hobgoblin, I: ice monster, R: rattlesnake, O: orc, Z: zombie, L: leprechaun, C: centaur, Q: quagga, A: aquator, N: nymph, Y: yeti, F: venus flytrap, T: troll, W: wraith, P: phantom, X: xeroc, U: black unicorn, M: medusa, V: vampire, G: griffin, J: jabberwock, D: dragon
-
-| Floor | Top candidates | Names |
-| --- | --- | --- |
-| 1 | K 20%, E 20%, B 20%, S 20%, H 20% | kestrel, emu, bat, snake, hobgoblin |
-| 2 | K 18%, E 18%, B 18%, S 18%, H 18% | kestrel, emu, bat, snake, hobgoblin |
-| 3 | K 16%, E 16%, B 16%, S 16%, H 16% | kestrel, emu, bat, snake, hobgoblin |
-| 4 | K 14%, E 14%, B 14%, S 14%, H 14% | kestrel, emu, bat, snake, hobgoblin |
-| 5 | K 12%, E 12%, B 12%, S 12%, H 12% | kestrel, emu, bat, snake, hobgoblin |
-| 6 | K 10%, E 10%, B 10%, S 10%, H 10% | kestrel, emu, bat, snake, hobgoblin |
-| 7 | E 10%, B 10%, S 10%, H 10%, I 10% | emu, bat, snake, hobgoblin, ice monster |
-| 8 | B 10%, S 10%, H 10%, I 10%, R 10% | bat, snake, hobgoblin, ice monster, rattlesnake |
-| 9 | S 10%, H 10%, I 10%, R 10%, O 10% | snake, hobgoblin, ice monster, rattlesnake, orc |
-| 10 | H 10%, I 10%, R 10%, O 10%, Z 10% | hobgoblin, ice monster, rattlesnake, orc, zombie |
-| 11 | I 10%, R 10%, O 10%, Z 10%, L 10% | ice monster, rattlesnake, orc, zombie, leprechaun |
-| 12 | R 10%, O 10%, Z 10%, L 10%, C 10% | rattlesnake, orc, zombie, leprechaun, centaur |
-| 13 | O 10%, Z 10%, L 10%, C 10%, Q 10% | orc, zombie, leprechaun, centaur, quagga |
-| 14 | Z 10%, L 10%, C 10%, Q 10%, A 10% | zombie, leprechaun, centaur, quagga, aquator |
-| 15 | L 10%, C 10%, Q 10%, A 10%, N 10% | leprechaun, centaur, quagga, aquator, nymph |
-| 16 | C 10%, Q 10%, A 10%, N 10%, Y 10% | centaur, quagga, aquator, nymph, yeti |
-| 17 | Q 10%, A 10%, N 10%, Y 10%, F 10% | quagga, aquator, nymph, yeti, venus flytrap |
-| 18 | A 10%, N 10%, Y 10%, F 10%, T 10% | aquator, nymph, yeti, venus flytrap, troll |
-| 19 | N 10%, Y 10%, F 10%, T 10%, W 10% | nymph, yeti, venus flytrap, troll, wraith |
-| 20 | Y 10%, F 10%, T 10%, W 10%, P 10% | yeti, venus flytrap, troll, wraith, phantom |
-| 21 | F 10%, T 10%, W 10%, P 10%, X 10% | venus flytrap, troll, wraith, phantom, xeroc |
-| 22 | T 10%, W 10%, P 10%, X 10%, U 10% | troll, wraith, phantom, xeroc, black unicorn |
-| 23 | M 12%, V 12%, G 12%, J 12%, D 12% | medusa, vampire, griffin, jabberwock, dragon |
-| 24 | M 14%, V 14%, G 14%, J 14%, D 14% | medusa, vampire, griffin, jabberwock, dragon |
-| 25 | M 16%, V 16%, G 16%, J 16%, D 16% | medusa, vampire, griffin, jabberwock, dragon |
-| 26 | M 18%, V 18%, G 18%, J 18%, D 18% | medusa, vampire, griffin, jabberwock, dragon |
 
 ## Drop Rate Reference
 
 Theoretical expected values including normal floor drops and treasure rooms. Monster-carried items and simulation are not included.
 
 ![Drop rate reference](Drop-Rate-Reference-en.svg)
-
-### Per Floor
-
-| Floor | Weapon | Armor | Scroll | Potion | Ring | Stick | Subtotal | Food | GOLD |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 0.2 | 0.2 | 1.3 | 0.9 | 0.1 | 0.1 | 3.5 | 0.6 | 118.1 |
-| 2 | 0.2 | 0.2 | 1.3 | 0.9 | 0.1 | 0.1 | 3.5 | 0.6 | 136.9 |
-| 3 | 0.2 | 0.2 | 1.3 | 0.9 | 0.1 | 0.1 | 3.5 | 0.6 | 155.6 |
-| 4 | 0.2 | 0.2 | 1.2 | 0.9 | 0.1 | 0.1 | 3.5 | 0.7 | 174.4 |
-| 5 | 0.2 | 0.2 | 1.2 | 0.9 | 0.1 | 0.1 | 3.5 | 0.6 | 193.1 |
-| 6 | 0.2 | 0.2 | 1.2 | 0.9 | 0.1 | 0.1 | 3.5 | 0.6 | 211.9 |
-| 7 | 0.2 | 0.2 | 1.2 | 0.9 | 0.1 | 0.1 | 3.5 | 0.6 | 230.6 |
-| 8 | 0.2 | 0.2 | 1.2 | 0.9 | 0.1 | 0.1 | 3.5 | 0.6 | 249.4 |
-| 9 | 0.2 | 0.2 | 1.2 | 0.9 | 0.1 | 0.1 | 3.5 | 0.6 | 268.1 |
 
 ### Cumulative on Arrival
 
@@ -102,26 +59,26 @@ Sorted from lower to higher expected damage within each role. Japanese names are
 | banded mail | 帯金のよろい | 4 | 10% | 90 |
 | plate mail | 鋼鉄のよろい | 3 | 5% | 150 |
 
-## Potions by Worth
+## Potions by Worth, Low to High
 
 | Appearance | Name | Japanese | Chance | Worth | Use message |
 | --- | --- | --- | --- | --- | --- |
-| purple | raise level | 経験が増す | 2% | 250 | you suddenly feel much more skillful |
-| yellow | extra healing | 体力がとても回復する | 5% | 200 | you begin to feel much better |
-| plaid | haste self | 素早くなる | 5% | 190 | you feel yourself moving much faster |
-| grey | gain strength | 強さが増す | 13% | 150 | you feel stronger, now.  What bulging muscles! |
-| clear | healing | 体力が回復する | 13% | 130 | you begin to feel better |
-| amber | restore strength | 強さが元にもどる | 13% | 130 | hey, this tastes great.  It make you feel warm all over |
-| pink | monster detection | 遠くの怪物がわかる | 6% | 130 | you sense monsters |
-| white | magic detection | 遠くのものがわかる | 6% | 105 | you sense magic |
-| brown | see invisible | 見えないものが見える | 3% | 100 | this potion tastes like slime-mold juice |
-| orange | levitation | 空中に浮きあがる | 6% | 75 | you start to float in the air |
 | red | hallucination | 幻覚をおこす | 8% | 5 | Oh, wow!  Everything seems so cosmic! |
 | green | poison | 毒の | 8% | 5 | you feel very sick now |
 | blue | confusion | 頭が混乱する | 7% | 5 | wait, what's going on here. Huh? What? Who? |
 | black | blindness | 目が見えなくなる | 5% | 5 | a cloak of darkness falls around you |
+| orange | levitation | 空中に浮きあがる | 6% | 75 | you start to float in the air |
+| brown | see invisible | 見えないものが見える | 3% | 100 | this potion tastes like slime-mold juice |
+| white | magic detection | 遠くのものがわかる | 6% | 105 | you sense magic |
+| clear | healing | 体力が回復する | 13% | 130 | you begin to feel better |
+| amber | restore strength | 強さが元にもどる | 13% | 130 | hey, this tastes great.  It make you feel warm all over |
+| pink | monster detection | 遠くの怪物がわかる | 6% | 130 | you sense monsters |
+| grey | gain strength | 強さが増す | 13% | 150 | you feel stronger, now.  What bulging muscles! |
+| plaid | haste self | 素早くなる | 5% | 190 | you feel yourself moving much faster |
+| yellow | extra healing | 体力がとても回復する | 5% | 200 | you begin to feel much better |
+| purple | raise level | 経験が増す | 2% | 250 | you suddenly feel much more skillful |
 
-## Scrolls by Worth
+## Scrolls by Worth, Low to High
 
 Normal uses the adjusted `identify` scroll table. Old 0% individual identify scrolls are omitted. Classic/Strict use the Rogue 5.4.4 table.
 
@@ -129,81 +86,83 @@ Normal uses the adjusted `identify` scroll table. Old 0% individual identify scr
 
 | Name | Japanese | Chance | Worth | Use message |
 | --- | --- | --- | --- | --- |
-| protect armor | よろいを守る | 2% | 250 | your armor is covered by a shimmering red shield |
-| scare monster | 怪物を近寄せない | 4% | 200 | you hear maniacal laughter in the distance |
-| hold monster | 怪物を封じこめる | 3% | 180 | the monsters around you freeze |
-| teleportation | テレポートする | 7% | 165 | - |
-| enchant armor | よろいに魔法をかける | 8% | 160 | your armor glows red for a moment |
+| sleep | 眠りにおちる | 5% | 5 | you fall asleep |
+| aggravate monsters | 怪物を怒らせる | 4% | 20 | you hear a high pitched humming noise |
+| food detection | 食料を探す | 4% | 50 | your nose tingles and you smell food |
+| create monster | 怪物を作りだす | 5% | 75 | you hear a faint cry of anguish in the distance |
+| identify | 鑑定の | 27% | 100 | this scroll is an identify scroll |
+| remove curse | のろいを解く | 8% | 105 | you feel as if somebody is watching over you |
+| monster confusion | 怪物を混乱させる | 8% | 140 | your hands begin to glow red |
 | enchant weapon | 武器に魔法をかける | 10% | 150 | your red glows blue for a moment |
 | magic mapping | 魔法の地図の | 5% | 150 | oh, now this scroll has a map on it |
-| monster confusion | 怪物を混乱させる | 8% | 140 | your hands begin to glow red |
-| remove curse | のろいを解く | 8% | 105 | you feel as if somebody is watching over you |
-| identify | 鑑定の | 27% | 100 | this scroll is an identify scroll |
-| create monster | 怪物を作りだす | 5% | 75 | you hear a faint cry of anguish in the distance |
-| food detection | 食料を探す | 4% | 50 | your nose tingles and you smell food |
-| aggravate monsters | 怪物を怒らせる | 4% | 20 | you hear a high pitched humming noise |
-| sleep | 眠りにおちる | 5% | 5 | you fall asleep |
+| enchant armor | よろいに魔法をかける | 8% | 160 | your armor glows red for a moment |
+| teleportation | テレポートする | 7% | 165 | - |
+| hold monster | 怪物を封じこめる | 3% | 180 | the monsters around you freeze |
+| scare monster | 怪物を近寄せない | 4% | 200 | you hear maniacal laughter in the distance |
+| protect armor | よろいを守る | 2% | 250 | your armor is covered by a shimmering red shield |
 
 ### Classic / Strict
 
 | Name | Japanese | Chance | Worth | Use message |
 | --- | --- | --- | --- | --- |
-| protect armor | よろいを守る | 2% | 250 | your armor is covered by a shimmering red shield |
-| scare monster | 怪物を近寄せない | 3% | 200 | you hear maniacal laughter in the distance |
-| hold monster | 怪物を封じこめる | 2% | 180 | the monsters around you freeze |
-| teleportation | テレポートする | 5% | 165 | - |
-| enchant armor | よろいに魔法をかける | 7% | 160 | your armor glows red for a moment |
-| enchant weapon | 武器に魔法をかける | 8% | 150 | your red glows blue for a moment |
-| magic mapping | 魔法の地図の | 4% | 150 | oh, now this scroll has a map on it |
-| monster confusion | 怪物を混乱させる | 7% | 140 | your hands begin to glow red |
-| identify ring, wand or staff | 指輪や杖がわかる | 10% | 115 | this scroll is an identify ring, wand or staff scroll |
-| remove curse | のろいを解く | 7% | 105 | you feel as if somebody is watching over you |
-| identify armor | よろいがわかる | 7% | 100 | this scroll is an identify armor scroll |
+| sleep | 眠りにおちる | 3% | 5 | you fall asleep |
+| aggravate monsters | 怪物を怒らせる | 3% | 20 | you hear a high pitched humming noise |
+| food detection | 食料を探す | 2% | 60 | your nose tingles and you smell food |
+| create monster | 怪物を作りだす | 4% | 75 | you hear a faint cry of anguish in the distance |
 | identify potion | 水薬がわかる | 10% | 80 | this scroll is an identify potion scroll |
 | identify scroll | 巻き物がわかる | 10% | 80 | this scroll is an identify scroll scroll |
 | identify weapon | 武器がわかる | 6% | 80 | this scroll is an identify weapon scroll |
-| create monster | 怪物を作りだす | 4% | 75 | you hear a faint cry of anguish in the distance |
-| food detection | 食料を探す | 2% | 60 | your nose tingles and you smell food |
-| aggravate monsters | 怪物を怒らせる | 3% | 20 | you hear a high pitched humming noise |
-| sleep | 眠りにおちる | 3% | 5 | you fall asleep |
+| identify armor | よろいがわかる | 7% | 100 | this scroll is an identify armor scroll |
+| remove curse | のろいを解く | 7% | 105 | you feel as if somebody is watching over you |
+| identify ring, wand or staff | 指輪や杖がわかる | 10% | 115 | this scroll is an identify ring, wand or staff scroll |
+| monster confusion | 怪物を混乱させる | 7% | 140 | your hands begin to glow red |
+| enchant weapon | 武器に魔法をかける | 8% | 150 | your red glows blue for a moment |
+| magic mapping | 魔法の地図の | 4% | 150 | oh, now this scroll has a map on it |
+| enchant armor | よろいに魔法をかける | 7% | 160 | your armor glows red for a moment |
+| teleportation | テレポートする | 5% | 165 | - |
+| hold monster | 怪物を封じこめる | 2% | 180 | the monsters around you freeze |
+| scare monster | 怪物を近寄せない | 3% | 200 | you hear maniacal laughter in the distance |
+| protect armor | よろいを守る | 2% | 250 | your armor is covered by a shimmering red shield |
 
-## Rings by Worth
+## Rings by Worth, Low to High
 
-| Name | Japanese | Chance | Worth | Food use |
+Food-use modifier is extra hunger while worn. Chance means one extra use at that odds; saving means one use is refunded at that odds.
+
+| Name | Japanese | Chance | Worth | Food-use modifier |
 | --- | --- | --- | --- | --- |
-| stealth | 身を隠す | 7% | 470 | 1 |
-| regeneration | 体力が復活する | 4% | 460 | 2 |
-| dexterity | 機敏になる | 8% | 440 | -3 |
-| searching | 隠れたものを見つける | 10% | 420 | -3 |
-| protection | 守りの | 9% | 400 | 1 |
-| add strength | 強さが増す | 9% | 400 | 1 |
-| increase damage | ダメージを増やす | 8% | 400 | -3 |
-| maintain armor | よろいが丈夫になる | 5% | 380 | 1 |
-| see invisible | 見えないものが見える | 10% | 310 | -5 |
-| sustain strength | 強さが減らない | 5% | 280 | 1 |
-| slow digestion | 食べものが長持ちする | 9% | 240 | -2 |
-| teleportation | テレポートする | 5% | 30 | 0 |
-| aggravate monster | 怪物を怒らせる | 10% | 10 | 0 |
-| adornment | 飾りものの | 1% | 10 | 0 |
+| aggravate monster | 怪物を怒らせる | 10% | 10 | none |
+| adornment | 飾りものの | 1% | 10 | none |
+| teleportation | テレポートする | 5% | 30 | none |
+| slow digestion | 食べものが長持ちする | 9% | 240 | save 1/2 |
+| sustain strength | 強さが減らない | 5% | 280 | +1 |
+| see invisible | 見えないものが見える | 10% | 310 | +1 at 1/5 |
+| maintain armor | よろいが丈夫になる | 5% | 380 | +1 |
+| protection | 守りの | 9% | 400 | +1 |
+| add strength | 強さが増す | 9% | 400 | +1 |
+| increase damage | ダメージを増やす | 8% | 400 | +1 at 1/3 |
+| searching | 隠れたものを見つける | 10% | 420 | +1 at 1/3 |
+| dexterity | 機敏になる | 8% | 440 | +1 at 1/3 |
+| regeneration | 体力が復活する | 4% | 460 | +2 |
+| stealth | 身を隠す | 7% | 470 | +1 |
 
-## Wands and Staves by Worth
+## Wands and Staves by Worth, Low to High
 
 | Name | Japanese | Chance | Worth | Initial charges |
 | --- | --- | --- | --- | --- |
-| slow monster | 怪物を遅くする | 11% | 350 | slow monster: 3-7 |
-| teleport away | 怪物を遠くに飛ばす | 6% | 340 | teleport away: 3-7 |
-| lightning | 稲妻の | 3% | 330 | lightning: 3-7 |
-| fire | 火炎の | 3% | 330 | fire: 3-7 |
-| cold | 冷気の | 3% | 330 | cold: 3-7 |
-| polymorph | ほかの怪物にする | 15% | 310 | polymorph: 3-7 |
-| drain life | 生命を吸い取る | 9% | 300 | drain life: 3-7 |
-| cancellation | 魔法を打ち消す | 5% | 280 | cancellation: 3-7 |
-| light | 明かりの | 12% | 250 | light: 10-19 |
-| magic missile | 魔法のミサイルの | 10% | 170 | magic missile: 3-7 |
-| teleport to | 近くへ飛ばす | 6% | 50 | teleport to: 3-7 |
 | haste monster | 怪物を素早くする | 10% | 5 | haste monster: 3-7 |
 | invisibility | 怪物を見えなくする | 6% | 5 | invisibility: 3-7 |
 | nothing | 役に立たない | 1% | 5 | nothing: 3-7 |
+| teleport to | 近くへ飛ばす | 6% | 50 | teleport to: 3-7 |
+| magic missile | 魔法のミサイルの | 10% | 170 | magic missile: 3-7 |
+| light | 明かりの | 12% | 250 | light: 10-19 |
+| cancellation | 魔法を打ち消す | 5% | 280 | cancellation: 3-7 |
+| drain life | 生命を吸い取る | 9% | 300 | drain life: 3-7 |
+| polymorph | ほかの怪物にする | 15% | 310 | polymorph: 3-7 |
+| lightning | 稲妻の | 3% | 330 | lightning: 3-7 |
+| fire | 火炎の | 3% | 330 | fire: 3-7 |
+| cold | 冷気の | 3% | 330 | cold: 3-7 |
+| teleport away | 怪物を遠くに飛ばす | 6% | 340 | teleport away: 3-7 |
+| slow monster | 怪物を遅くする | 11% | 350 | slow monster: 3-7 |
 
 ## Traps
 
