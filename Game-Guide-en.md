@@ -2,6 +2,39 @@
 
 This page is generated from the game source tables, so the values track the current implementation.
 
+## First Exploration
+
+Before reading the tables, learn the few actions that prevent early confusion.
+
+### Essential Controls
+
+| Control | Use |
+| --- | --- |
+| D-pad | Move in 8 directions. Moving into a monster attacks it. |
+| A | Confirm, pick up items, or use stairs. |
+| Hold B + D-pad | Run. Stops at walls, doors, monsters, branches, items, traps, stairs, and similar points. |
+| Select+B | Search all 8 neighboring tiles for secret doors, secret passages, and hidden traps. |
+| A+B | Wait one turn. Use it in a safe place to recover HP. |
+| Select | Open inventory, log, settings, and help. |
+
+### Common Sticking Points
+
+| Situation | What to do |
+| --- | --- |
+| No exit | Walk along walls and use Select+B several times on suspicious spots. One search often fails. |
+| Dead-end corridor | Search the tip and nearby walls for a secret door. |
+| No staircase | Look for unexplored rooms, secret doors, or secret passages. |
+| Low HP | Use A+B in a safe place. Waiting still costs hunger. |
+
+### First Goals
+
+| Topic | Guideline |
+| --- | --- |
+| Floor 1 | Pick up visible items and learn the rhythm of fighting, collecting, and finding stairs. |
+| Potions and scrolls | Appearances change each run. Try them when safe and use the log to remember results. |
+| Running | A travel shortcut for corridors, not a universal escape tool. |
+| Searching | Costs turns and food. Use it when a dead end, wall, or incomplete floor feels suspicious. |
+
 ## Monster Appearance by Floor
 
 Theoretical values from Rogue 5.4.4 `randmonster()` and `LEVEL_MONSTERS`.
