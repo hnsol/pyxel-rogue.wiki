@@ -8,6 +8,10 @@ Learn the few actions that prevent early confusion.
 
 ![First exploration card](Beginner-Guide-en.svg)
 
+## Spoiler Warning
+
+The sections below include monster floors, drop expectations, and item effects that you may prefer to discover during play.
+
 ## Monster Appearance by Floor
 
 Theoretical values from Rogue 5.4.4 `randmonster()` and `LEVEL_MONSTERS`.
