@@ -4,7 +4,7 @@ This page is generated from the game source tables, so the values track the curr
 
 ## First Exploration
 
-Before reading the tables, learn the few actions that prevent early confusion.
+Learn the few actions that prevent early confusion.
 
 ![First exploration card](Beginner-Guide-en.svg)
 
