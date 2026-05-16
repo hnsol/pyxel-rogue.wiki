@@ -61,22 +61,22 @@ Sorted from lower to higher expected damage within each role. Japanese names are
 
 ## Potions by Worth, Low to High
 
-| Appearance | Name | Japanese | Chance | Worth | Use message |
-| --- | --- | --- | --- | --- | --- |
-| red | hallucination | 幻覚をおこす | 8% | 5 | Oh, wow!  Everything seems so cosmic! |
-| green | poison | 毒の | 8% | 5 | you feel very sick now |
-| blue | confusion | 頭が混乱する | 7% | 5 | wait, what's going on here. Huh? What? Who? |
-| black | blindness | 目が見えなくなる | 5% | 5 | a cloak of darkness falls around you |
-| orange | levitation | 空中に浮きあがる | 6% | 75 | you start to float in the air |
-| brown | see invisible | 見えないものが見える | 3% | 100 | this potion tastes like slime-mold juice |
-| white | magic detection | 遠くのものがわかる | 6% | 105 | you sense magic |
-| clear | healing | 体力が回復する | 13% | 130 | you begin to feel better |
-| amber | restore strength | 強さが元にもどる | 13% | 130 | hey, this tastes great.  It make you feel warm all over |
-| pink | monster detection | 遠くの怪物がわかる | 6% | 130 | you sense monsters |
-| grey | gain strength | 強さが増す | 13% | 150 | you feel stronger, now.  What bulging muscles! |
-| plaid | haste self | 素早くなる | 5% | 190 | you feel yourself moving much faster |
-| yellow | extra healing | 体力がとても回復する | 5% | 200 | you begin to feel much better |
-| purple | raise level | 経験が増す | 2% | 250 | you suddenly feel much more skillful |
+| Appearance | Name | Japanese | Chance | Worth | Use message | 使用メッセージ |
+| --- | --- | --- | --- | --- | --- | --- |
+| red | hallucination | 幻覚をおこす | 8% | 5 | Oh, wow!  Everything seems so cosmic! | ふにゃ？ 何もかもが虹色にみえるなあ？ |
+| green | poison | 毒の | 8% | 5 | you feel very sick now | この水薬は毒だった！ |
+| blue | confusion | 頭が混乱する | 7% | 5 | wait, what's going on here. Huh? What? Who? | あれ？ ここはどこ？ 私はだれ？ |
+| black | blindness | 目が見えなくなる | 5% | 5 | a cloak of darkness falls around you | 深い暗闇のとばりがあたりをおおってゆく |
+| orange | levitation | 空中に浮きあがる | 6% | 75 | you start to float in the air | 体が宙に浮いてしまった！ |
+| brown | see invisible | 見えないものが見える | 3% | 100 | this potion tastes like slime-mold juice | この水薬はこけももジュースのような味がする |
+| white | magic detection | 遠くのものがわかる | 6% | 105 | you sense magic | 魔法の気配を感じた |
+| clear | healing | 体力が回復する | 13% | 130 | you begin to feel better | 気分がよくなった！ |
+| amber | restore strength | 強さが元にもどる | 13% | 130 | hey, this tastes great.  It make you feel warm all over | これはうまい！ からだがポカポカしてきた |
+| pink | monster detection | 遠くの怪物がわかる | 6% | 130 | you sense monsters | 怪物の気配を感じた |
+| grey | gain strength | 強さが増す | 13% | 150 | you feel stronger, now.  What bulging muscles! | 何だか、力がわいてくるぞ！ |
+| plaid | haste self | 素早くなる | 5% | 190 | you feel yourself moving much faster | 体が素早く動くようになった！ |
+| yellow | extra healing | 体力がとても回復する | 5% | 200 | you begin to feel much better | とても気分がよくなった！ |
+| purple | raise level | 経験が増す | 2% | 250 | you suddenly feel much more skillful | 急に腕前が上がったような気がした |
 
 ## Scrolls by Worth, Low to High
 
@@ -84,45 +84,45 @@ Normal uses the adjusted `identify` scroll table. Old 0% individual identify scr
 
 ### Normal
 
-| Name | Japanese | Chance | Worth | Use message |
-| --- | --- | --- | --- | --- |
-| sleep | 眠りにおちる | 5% | 5 | you fall asleep |
-| aggravate monsters | 怪物を怒らせる | 4% | 20 | you hear a high pitched humming noise |
-| food detection | 食料を探す | 4% | 50 | your nose tingles and you smell food |
-| create monster | 怪物を作りだす | 5% | 75 | you hear a faint cry of anguish in the distance |
-| identify | 鑑定の | 27% | 100 | this scroll is an identify scroll |
-| remove curse | のろいを解く | 8% | 105 | you feel as if somebody is watching over you |
-| monster confusion | 怪物を混乱させる | 8% | 140 | your hands begin to glow red |
-| enchant weapon | 武器に魔法をかける | 10% | 150 | your red glows blue for a moment |
-| magic mapping | 魔法の地図の | 5% | 150 | oh, now this scroll has a map on it |
-| enchant armor | よろいに魔法をかける | 8% | 160 | your armor glows red for a moment |
-| teleportation | テレポートする | 7% | 165 | - |
-| hold monster | 怪物を封じこめる | 3% | 180 | the monsters around you freeze |
-| scare monster | 怪物を近寄せない | 4% | 200 | you hear maniacal laughter in the distance |
-| protect armor | よろいを守る | 2% | 250 | your armor is covered by a shimmering red shield |
+| Name | Japanese | Chance | Worth | Use message | 使用メッセージ |
+| --- | --- | --- | --- | --- | --- |
+| sleep | 眠りにおちる | 5% | 5 | you fall asleep | 知らないうちに眠り込んでしまった |
+| aggravate monsters | 怪物を怒らせる | 4% | 20 | you hear a high pitched humming noise | どこからか、かん高いうなり声が聞こえてくる |
+| food detection | 食料を探す | 4% | 50 | your nose tingles and you smell food | 鼻がむずむずし、食料のにおいがした |
+| create monster | 怪物を作りだす | 5% | 75 | you hear a faint cry of anguish in the distance | 遠くから、かすかな怒りの叫びが聞こえる |
+| identify | 鑑定の | 27% | 100 | this scroll is an identify scroll | これは鑑定のを調べる巻き物だった |
+| remove curse | のろいを解く | 8% | 105 | you feel as if somebody is watching over you | ふっと、誰かに見つめられているような気がした |
+| monster confusion | 怪物を混乱させる | 8% | 140 | your hands begin to glow red | 手が赤く輝きはじめた |
+| enchant weapon | 武器に魔法をかける | 10% | 150 | your red glows blue for a moment | 手に持った赤が、ほんの少し青輝きに包まれた |
+| magic mapping | 魔法の地図の | 5% | 150 | oh, now this scroll has a map on it | おや、この巻き物には地図が書いてある！ |
+| enchant armor | よろいに魔法をかける | 8% | 160 | your armor glows red for a moment | 着ているよろいが、ほんの少し赤の輝きに包まれた |
+| teleportation | テレポートする | 7% | 165 | - | - |
+| hold monster | 怪物を封じこめる | 3% | 180 | the monsters around you freeze | 怪物どもは動けなくなった！ |
+| scare monster | 怪物を近寄せない | 4% | 200 | you hear maniacal laughter in the distance | 遠くから、狂ったような笑い声が聞こえてくる |
+| protect armor | よろいを守る | 2% | 250 | your armor is covered by a shimmering red shield | 着ているよろいは、輝く赤の光に守られた |
 
 ### Classic / Strict
 
-| Name | Japanese | Chance | Worth | Use message |
-| --- | --- | --- | --- | --- |
-| sleep | 眠りにおちる | 3% | 5 | you fall asleep |
-| aggravate monsters | 怪物を怒らせる | 3% | 20 | you hear a high pitched humming noise |
-| food detection | 食料を探す | 2% | 60 | your nose tingles and you smell food |
-| create monster | 怪物を作りだす | 4% | 75 | you hear a faint cry of anguish in the distance |
-| identify potion | 水薬がわかる | 10% | 80 | this scroll is an identify potion scroll |
-| identify scroll | 巻き物がわかる | 10% | 80 | this scroll is an identify scroll scroll |
-| identify weapon | 武器がわかる | 6% | 80 | this scroll is an identify weapon scroll |
-| identify armor | よろいがわかる | 7% | 100 | this scroll is an identify armor scroll |
-| remove curse | のろいを解く | 7% | 105 | you feel as if somebody is watching over you |
-| identify ring, wand or staff | 指輪や杖がわかる | 10% | 115 | this scroll is an identify ring, wand or staff scroll |
-| monster confusion | 怪物を混乱させる | 7% | 140 | your hands begin to glow red |
-| enchant weapon | 武器に魔法をかける | 8% | 150 | your red glows blue for a moment |
-| magic mapping | 魔法の地図の | 4% | 150 | oh, now this scroll has a map on it |
-| enchant armor | よろいに魔法をかける | 7% | 160 | your armor glows red for a moment |
-| teleportation | テレポートする | 5% | 165 | - |
-| hold monster | 怪物を封じこめる | 2% | 180 | the monsters around you freeze |
-| scare monster | 怪物を近寄せない | 3% | 200 | you hear maniacal laughter in the distance |
-| protect armor | よろいを守る | 2% | 250 | your armor is covered by a shimmering red shield |
+| Name | Japanese | Chance | Worth | Use message | 使用メッセージ |
+| --- | --- | --- | --- | --- | --- |
+| sleep | 眠りにおちる | 3% | 5 | you fall asleep | 知らないうちに眠り込んでしまった |
+| aggravate monsters | 怪物を怒らせる | 3% | 20 | you hear a high pitched humming noise | どこからか、かん高いうなり声が聞こえてくる |
+| food detection | 食料を探す | 2% | 60 | your nose tingles and you smell food | 鼻がむずむずし、食料のにおいがした |
+| create monster | 怪物を作りだす | 4% | 75 | you hear a faint cry of anguish in the distance | 遠くから、かすかな怒りの叫びが聞こえる |
+| identify potion | 水薬がわかる | 10% | 80 | this scroll is an identify potion scroll | これは水薬がわかるを調べる巻き物だった |
+| identify scroll | 巻き物がわかる | 10% | 80 | this scroll is an identify scroll scroll | これは巻き物がわかるを調べる巻き物だった |
+| identify weapon | 武器がわかる | 6% | 80 | this scroll is an identify weapon scroll | これは武器がわかるを調べる巻き物だった |
+| identify armor | よろいがわかる | 7% | 100 | this scroll is an identify armor scroll | これはよろいがわかるを調べる巻き物だった |
+| remove curse | のろいを解く | 7% | 105 | you feel as if somebody is watching over you | ふっと、誰かに見つめられているような気がした |
+| identify ring, wand or staff | 指輪や杖がわかる | 10% | 115 | this scroll is an identify ring, wand or staff scroll | これは指輪や杖がわかるを調べる巻き物だった |
+| monster confusion | 怪物を混乱させる | 7% | 140 | your hands begin to glow red | 手が赤く輝きはじめた |
+| enchant weapon | 武器に魔法をかける | 8% | 150 | your red glows blue for a moment | 手に持った赤が、ほんの少し青輝きに包まれた |
+| magic mapping | 魔法の地図の | 4% | 150 | oh, now this scroll has a map on it | おや、この巻き物には地図が書いてある！ |
+| enchant armor | よろいに魔法をかける | 7% | 160 | your armor glows red for a moment | 着ているよろいが、ほんの少し赤の輝きに包まれた |
+| teleportation | テレポートする | 5% | 165 | - | - |
+| hold monster | 怪物を封じこめる | 2% | 180 | the monsters around you freeze | 怪物どもは動けなくなった！ |
+| scare monster | 怪物を近寄せない | 3% | 200 | you hear maniacal laughter in the distance | 遠くから、狂ったような笑い声が聞こえてくる |
+| protect armor | よろいを守る | 2% | 250 | your armor is covered by a shimmering red shield | 着ているよろいは、輝く赤の光に守られた |
 
 ## Rings by Worth, Low to High
 

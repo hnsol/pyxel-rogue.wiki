@@ -61,22 +61,22 @@ K: 大はやぶさ, E: 大うずら, B: 大こうもり, S: へび, H: 小鬼, I
 
 ## ポーション一覧（価値の低い順）
 
-| 外見 | 名前 | Name | 出現率 | 価値 | 使用メッセージ |
-| --- | --- | --- | --- | --- | --- |
-| 赤い | 幻覚をおこす | hallucination | 8% | 5 | ふにゃ？ 何もかもが虹色にみえるなあ？ |
-| 緑の | 毒の | poison | 8% | 5 | この水薬は毒だった！ |
-| 青い | 頭が混乱する | confusion | 7% | 5 | あれ？ ここはどこ？ 私はだれ？ |
-| 黒い | 目が見えなくなる | blindness | 5% | 5 | 深い暗闇のとばりがあたりをおおってゆく |
-| 橙色の | 空中に浮きあがる | levitation | 6% | 75 | 体が宙に浮いてしまった！ |
-| 茶色の | 見えないものが見える | see invisible | 3% | 100 | この水薬はこけももジュースのような味がする |
-| 白い | 遠くのものがわかる | magic detection | 6% | 105 | 魔法の気配を感じた |
-| 透明な | 体力が回復する | healing | 13% | 130 | 気分がよくなった！ |
-| 琥珀色の | 強さが元にもどる | restore strength | 13% | 130 | これはうまい！ からだがポカポカしてきた |
-| ピンクの | 遠くの怪物がわかる | monster detection | 6% | 130 | 怪物の気配を感じた |
-| 灰色の | 強さが増す | gain strength | 13% | 150 | 何だか、力がわいてくるぞ！ |
-| 水色の | 素早くなる | haste self | 5% | 190 | 体が素早く動くようになった！ |
-| 黄色い | 体力がとても回復する | extra healing | 5% | 200 | とても気分がよくなった！ |
-| 紫の | 経験が増す | raise level | 2% | 250 | 急に腕前が上がったような気がした |
+| 外見 | 名前 | Name | 出現率 | 価値 | 使用メッセージ | Use message |
+| --- | --- | --- | --- | --- | --- | --- |
+| 赤い | 幻覚をおこす | hallucination | 8% | 5 | ふにゃ？ 何もかもが虹色にみえるなあ？ | Oh, wow!  Everything seems so cosmic! |
+| 緑の | 毒の | poison | 8% | 5 | この水薬は毒だった！ | you feel very sick now |
+| 青い | 頭が混乱する | confusion | 7% | 5 | あれ？ ここはどこ？ 私はだれ？ | wait, what's going on here. Huh? What? Who? |
+| 黒い | 目が見えなくなる | blindness | 5% | 5 | 深い暗闇のとばりがあたりをおおってゆく | a cloak of darkness falls around you |
+| 橙色の | 空中に浮きあがる | levitation | 6% | 75 | 体が宙に浮いてしまった！ | you start to float in the air |
+| 茶色の | 見えないものが見える | see invisible | 3% | 100 | この水薬はこけももジュースのような味がする | this potion tastes like slime-mold juice |
+| 白い | 遠くのものがわかる | magic detection | 6% | 105 | 魔法の気配を感じた | you sense magic |
+| 透明な | 体力が回復する | healing | 13% | 130 | 気分がよくなった！ | you begin to feel better |
+| 琥珀色の | 強さが元にもどる | restore strength | 13% | 130 | これはうまい！ からだがポカポカしてきた | hey, this tastes great.  It make you feel warm all over |
+| ピンクの | 遠くの怪物がわかる | monster detection | 6% | 130 | 怪物の気配を感じた | you sense monsters |
+| 灰色の | 強さが増す | gain strength | 13% | 150 | 何だか、力がわいてくるぞ！ | you feel stronger, now.  What bulging muscles! |
+| 水色の | 素早くなる | haste self | 5% | 190 | 体が素早く動くようになった！ | you feel yourself moving much faster |
+| 黄色い | 体力がとても回復する | extra healing | 5% | 200 | とても気分がよくなった！ | you begin to feel much better |
+| 紫の | 経験が増す | raise level | 2% | 250 | 急に腕前が上がったような気がした | you suddenly feel much more skillful |
 
 ## 巻き物一覧（価値の低い順）
 
@@ -84,45 +84,45 @@ Normal は `identify` 巻き物を使う調整配列。0%の旧個別鑑定巻�
 
 ### Normal
 
-| 名前 | Name | 出現率 | 価値 | 使用メッセージ |
-| --- | --- | --- | --- | --- |
-| 眠りにおちる | sleep | 5% | 5 | 知らないうちに眠り込んでしまった |
-| 怪物を怒らせる | aggravate monsters | 4% | 20 | どこからか、かん高いうなり声が聞こえてくる |
-| 食料を探す | food detection | 4% | 50 | 鼻がむずむずし、食料のにおいがした |
-| 怪物を作りだす | create monster | 5% | 75 | 遠くから、かすかな怒りの叫びが聞こえる |
-| 鑑定の | identify | 27% | 100 | これは鑑定のを調べる巻き物だった |
-| のろいを解く | remove curse | 8% | 105 | ふっと、誰かに見つめられているような気がした |
-| 怪物を混乱させる | monster confusion | 8% | 140 | 手が赤く輝きはじめた |
-| 武器に魔法をかける | enchant weapon | 10% | 150 | 手に持った赤が、ほんの少し青輝きに包まれた |
-| 魔法の地図の | magic mapping | 5% | 150 | おや、この巻き物には地図が書いてある！ |
-| よろいに魔法をかける | enchant armor | 8% | 160 | 着ているよろいが、ほんの少し赤の輝きに包まれた |
-| テレポートする | teleportation | 7% | 165 | - |
-| 怪物を封じこめる | hold monster | 3% | 180 | 怪物どもは動けなくなった！ |
-| 怪物を近寄せない | scare monster | 4% | 200 | 遠くから、狂ったような笑い声が聞こえてくる |
-| よろいを守る | protect armor | 2% | 250 | 着ているよろいは、輝く赤の光に守られた |
+| 名前 | Name | 出現率 | 価値 | 使用メッセージ | Use message |
+| --- | --- | --- | --- | --- | --- |
+| 眠りにおちる | sleep | 5% | 5 | 知らないうちに眠り込んでしまった | you fall asleep |
+| 怪物を怒らせる | aggravate monsters | 4% | 20 | どこからか、かん高いうなり声が聞こえてくる | you hear a high pitched humming noise |
+| 食料を探す | food detection | 4% | 50 | 鼻がむずむずし、食料のにおいがした | your nose tingles and you smell food |
+| 怪物を作りだす | create monster | 5% | 75 | 遠くから、かすかな怒りの叫びが聞こえる | you hear a faint cry of anguish in the distance |
+| 鑑定の | identify | 27% | 100 | これは鑑定のを調べる巻き物だった | this scroll is an identify scroll |
+| のろいを解く | remove curse | 8% | 105 | ふっと、誰かに見つめられているような気がした | you feel as if somebody is watching over you |
+| 怪物を混乱させる | monster confusion | 8% | 140 | 手が赤く輝きはじめた | your hands begin to glow red |
+| 武器に魔法をかける | enchant weapon | 10% | 150 | 手に持った赤が、ほんの少し青輝きに包まれた | your red glows blue for a moment |
+| 魔法の地図の | magic mapping | 5% | 150 | おや、この巻き物には地図が書いてある！ | oh, now this scroll has a map on it |
+| よろいに魔法をかける | enchant armor | 8% | 160 | 着ているよろいが、ほんの少し赤の輝きに包まれた | your armor glows red for a moment |
+| テレポートする | teleportation | 7% | 165 | - | - |
+| 怪物を封じこめる | hold monster | 3% | 180 | 怪物どもは動けなくなった！ | the monsters around you freeze |
+| 怪物を近寄せない | scare monster | 4% | 200 | 遠くから、狂ったような笑い声が聞こえてくる | you hear maniacal laughter in the distance |
+| よろいを守る | protect armor | 2% | 250 | 着ているよろいは、輝く赤の光に守られた | your armor is covered by a shimmering red shield |
 
 ### Classic / Strict
 
-| 名前 | Name | 出現率 | 価値 | 使用メッセージ |
-| --- | --- | --- | --- | --- |
-| 眠りにおちる | sleep | 3% | 5 | 知らないうちに眠り込んでしまった |
-| 怪物を怒らせる | aggravate monsters | 3% | 20 | どこからか、かん高いうなり声が聞こえてくる |
-| 食料を探す | food detection | 2% | 60 | 鼻がむずむずし、食料のにおいがした |
-| 怪物を作りだす | create monster | 4% | 75 | 遠くから、かすかな怒りの叫びが聞こえる |
-| 水薬がわかる | identify potion | 10% | 80 | これは水薬がわかるを調べる巻き物だった |
-| 巻き物がわかる | identify scroll | 10% | 80 | これは巻き物がわかるを調べる巻き物だった |
-| 武器がわかる | identify weapon | 6% | 80 | これは武器がわかるを調べる巻き物だった |
-| よろいがわかる | identify armor | 7% | 100 | これはよろいがわかるを調べる巻き物だった |
-| のろいを解く | remove curse | 7% | 105 | ふっと、誰かに見つめられているような気がした |
-| 指輪や杖がわかる | identify ring, wand or staff | 10% | 115 | これは指輪や杖がわかるを調べる巻き物だった |
-| 怪物を混乱させる | monster confusion | 7% | 140 | 手が赤く輝きはじめた |
-| 武器に魔法をかける | enchant weapon | 8% | 150 | 手に持った赤が、ほんの少し青輝きに包まれた |
-| 魔法の地図の | magic mapping | 4% | 150 | おや、この巻き物には地図が書いてある！ |
-| よろいに魔法をかける | enchant armor | 7% | 160 | 着ているよろいが、ほんの少し赤の輝きに包まれた |
-| テレポートする | teleportation | 5% | 165 | - |
-| 怪物を封じこめる | hold monster | 2% | 180 | 怪物どもは動けなくなった！ |
-| 怪物を近寄せない | scare monster | 3% | 200 | 遠くから、狂ったような笑い声が聞こえてくる |
-| よろいを守る | protect armor | 2% | 250 | 着ているよろいは、輝く赤の光に守られた |
+| 名前 | Name | 出現率 | 価値 | 使用メッセージ | Use message |
+| --- | --- | --- | --- | --- | --- |
+| 眠りにおちる | sleep | 3% | 5 | 知らないうちに眠り込んでしまった | you fall asleep |
+| 怪物を怒らせる | aggravate monsters | 3% | 20 | どこからか、かん高いうなり声が聞こえてくる | you hear a high pitched humming noise |
+| 食料を探す | food detection | 2% | 60 | 鼻がむずむずし、食料のにおいがした | your nose tingles and you smell food |
+| 怪物を作りだす | create monster | 4% | 75 | 遠くから、かすかな怒りの叫びが聞こえる | you hear a faint cry of anguish in the distance |
+| 水薬がわかる | identify potion | 10% | 80 | これは水薬がわかるを調べる巻き物だった | this scroll is an identify potion scroll |
+| 巻き物がわかる | identify scroll | 10% | 80 | これは巻き物がわかるを調べる巻き物だった | this scroll is an identify scroll scroll |
+| 武器がわかる | identify weapon | 6% | 80 | これは武器がわかるを調べる巻き物だった | this scroll is an identify weapon scroll |
+| よろいがわかる | identify armor | 7% | 100 | これはよろいがわかるを調べる巻き物だった | this scroll is an identify armor scroll |
+| のろいを解く | remove curse | 7% | 105 | ふっと、誰かに見つめられているような気がした | you feel as if somebody is watching over you |
+| 指輪や杖がわかる | identify ring, wand or staff | 10% | 115 | これは指輪や杖がわかるを調べる巻き物だった | this scroll is an identify ring, wand or staff scroll |
+| 怪物を混乱させる | monster confusion | 7% | 140 | 手が赤く輝きはじめた | your hands begin to glow red |
+| 武器に魔法をかける | enchant weapon | 8% | 150 | 手に持った赤が、ほんの少し青輝きに包まれた | your red glows blue for a moment |
+| 魔法の地図の | magic mapping | 4% | 150 | おや、この巻き物には地図が書いてある！ | oh, now this scroll has a map on it |
+| よろいに魔法をかける | enchant armor | 7% | 160 | 着ているよろいが、ほんの少し赤の輝きに包まれた | your armor glows red for a moment |
+| テレポートする | teleportation | 5% | 165 | - | - |
+| 怪物を封じこめる | hold monster | 2% | 180 | 怪物どもは動けなくなった！ | the monsters around you freeze |
+| 怪物を近寄せない | scare monster | 3% | 200 | 遠くから、狂ったような笑い声が聞こえてくる | you hear maniacal laughter in the distance |
+| よろいを守る | protect armor | 2% | 250 | 着ているよろいは、輝く赤の光に守られた | your armor is covered by a shimmering red shield |
 
 ## 指輪一覧（価値の低い順）
 
