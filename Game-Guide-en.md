@@ -43,7 +43,7 @@ Sorted from lower to higher expected damage within each role. Japanese names are
 | throw | dart | 投げ矢 | 1x1 | 1x3 | 1.0 | 2.0 | 12% | 2 |
 | throw | shuriken | 手裏剣 | 1x2 | 2x4 | 1.5 | 5.0 | 12% | 5 |
 | throw | dagger | 短剣 | 1x6 | 1x4 | 3.5 | 2.5 | 8% | 3 |
-| throw | spear | 槍 | 2x3 | 1x6 | 4.0 | 3.5 | 12% | 5 |
+| throw | spear | ほこ | 2x3 | 1x6 | 4.0 | 3.5 | 12% | 5 |
 | missile | arrow | 矢 | 1x1 | 2x3 | 1.0 | 4.0 | 12% | 1 |
 
 ## Armors from Weak to Strong
