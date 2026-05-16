@@ -8,6 +8,8 @@ Learn the few actions that prevent early confusion.
 
 ![First exploration card](Beginner-Guide-en.svg)
 
+## Warning
+
 > [!WARNING]
 > **Spoiler Warning**
 >
