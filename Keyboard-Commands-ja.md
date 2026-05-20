@@ -2,6 +2,8 @@
 
 Rogue 5.4.4 の原作キー、Pyxel Rogue の現在実装、ゲームパッド操作の対応表。
 
+![キーボードコマンド対応表](images/keyboard-commands-ja.svg)
+
 状態:
 
 - **実装済**: Pyxel Rogue で操作可能
@@ -76,4 +78,3 @@ Rogue 5.4.4 の原作キー、Pyxel Rogue の現在実装、ゲームパッド�
 | Wizard | <kbd>+</kbd> / Ctrl系 | Wizard/debugコマンド | 未実装 | なし | **未実装** |
 
 参照: Rogue 5.4.4 `command.c` / 付属マニュアル、Pyxel Rogue `rogue.py` / 操作ドキュメント。
-

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Pyxel Rogue keyboard command reference</title>
+  <desc id="desc">Rogue 5.4.4 keyboard commands mapped to Pyxel Rogue and gamepad controls.</desc>
+  <rect width="1200" height="820" fill="#111318"/>
+  <rect x="28" y="28" width="1144" height="764" rx="18" fill="#191d24" stroke="#343b49" stroke-width="2"/>
+
+  <text x="60" y="78" fill="#e8edf5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="700">キーボードコマンド対応表</text>
+  <text x="60" y="112" fill="#9aa6b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">Rogue 5.4.4 原作キー / Pyxel Rogue 現在実装 / Gamepad 対応</text>
+
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15">
+    <circle cx="862" cy="72" r="7" fill="#73daca"/>
+    <text x="878" y="77" fill="#cbd5e1">実装済</text>
+    <circle cx="952" cy="72" r="7" fill="#b6a0ff"/>
+    <text x="968" y="77" fill="#cbd5e1">差分あり</text>
+    <circle cx="1056" cy="72" r="7" fill="#f7768e"/>
+    <text x="1072" y="77" fill="#cbd5e1">未実装</text>
+  </g>
+
+  <g transform="translate(60 150)">
+    <rect width="330" height="122" rx="12" fill="#202633" stroke="#343b49"/>
+    <text x="20" y="34" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">h j k l / y u b n</text>
+    <text x="20" y="66" fill="#e8edf5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">移動</text>
+    <text x="20" y="96" fill="#9aa6b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">D-pad / Start補助で斜め入力</text>
+    <circle cx="300" cy="28" r="8" fill="#73daca"/>
+  </g>
+
+  <g transform="translate(435 150)">
+    <rect width="330" height="122" rx="12" fill="#202633" stroke="#343b49"/>
+    <text x="20" y="34" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">H / Ctrl+方向</text>
+    <text x="20" y="66" fill="#e8edf5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">Run / 通路Run</text>
+    <text x="20" y="96" fill="#9aa6b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">Shift+方向 / B長押し+D-padで近似</text>
+    <circle cx="300" cy="28" r="8" fill="#b6a0ff"/>
+  </g>
+
+  <g transform="translate(810 150)">
+    <rect width="330" height="122" rx="12" fill="#202633" stroke="#343b49"/>
+    <text x="20" y="34" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">. , &gt; &lt;</text>
+    <text x="20" y="66" fill="#e8edf5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">基本行動</text>
+    <text x="20" y="96" fill="#9aa6b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">待機 / 拾う / 階段</text>
+    <circle cx="300" cy="28" r="8" fill="#73daca"/>
+  </g>
+
+  <g transform="translate(60 306)">
+    <rect width="330" height="122" rx="12" fill="#202633" stroke="#343b49"/>
+    <text x="20" y="34" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">s ^ t z f m</text>
+    <text x="20" y="66" fill="#e8edf5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">探索 / 戦闘</text>
+    <text x="20" y="96" fill="#9aa6b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">search / trap / throw / zap / fight</text>
+    <circle cx="300" cy="28" r="8" fill="#73daca"/>
+  </g>
+
+  <g transform="translate(435 306)">
+    <rect width="330" height="122" rx="12" fill="#202633" stroke="#343b49"/>
+    <text x="20" y="34" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">q r e w W T P R</text>
+    <text x="20" y="66" fill="#e8edf5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">アイテム操作</text>
+    <text x="20" y="96" fill="#9aa6b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">Menuからも同じ操作へ接続</text>
+    <circle cx="300" cy="28" r="8" fill="#73daca"/>
+  </g>
+
+  <g transform="translate(810 306)">
+    <rect width="330" height="122" rx="12" fill="#202633" stroke="#343b49"/>
+    <text x="20" y="34" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">i I D ? / @</text>
+    <text x="20" y="66" fill="#e8edf5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">情報表示</text>
+    <text x="20" y="96" fill="#9aa6b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">Inventory / Help / 識別 / status</text>
+    <circle cx="300" cy="28" r="8" fill="#73daca"/>
+  </g>
+
+  <g transform="translate(60 462)">
+    <rect width="330" height="122" rx="12" fill="#202633" stroke="#343b49"/>
+    <text x="20" y="34" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">o Q a 0-9 Esc</text>
+    <text x="20" y="66" fill="#e8edf5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">補助コマンド</text>
+    <text x="20" y="96" fill="#9aa6b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">Settings / Quit / Again / Count</text>
+    <circle cx="300" cy="28" r="8" fill="#73daca"/>
+  </g>
+
+  <g transform="translate(435 462)">
+    <rect width="330" height="122" rx="12" fill="#202633" stroke="#343b49"/>
+    <text x="20" y="34" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">Space</text>
+    <text x="20" y="66" fill="#e8edf5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">斜め補助</text>
+    <text x="20" y="96" fill="#9aa6b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">原作のlegal no-opから置換</text>
+    <circle cx="300" cy="28" r="8" fill="#b6a0ff"/>
+  </g>
+
+  <g transform="translate(810 462)">
+    <rect width="330" height="122" rx="12" fill="#202633" stroke="#343b49"/>
+    <text x="20" y="34" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">S ! Wizard</text>
+    <text x="20" y="66" fill="#e8edf5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="700">未実装系</text>
+    <text x="20" y="96" fill="#9aa6b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16">Save / Shell / Debug commands</text>
+    <circle cx="300" cy="28" r="8" fill="#f7768e"/>
+  </g>
+
+  <g transform="translate(60 635)">
+    <rect width="1080" height="96" rx="12" fill="#141922" stroke="#343b49"/>
+    <text x="24" y="34" fill="#e8edf5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700">現在の到達点</text>
+    <text x="24" y="66" fill="#9aa6b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">通常プレイに必要なRogue commandはほぼ実装済み。大きな未実装はゲーム保存 S、shell !、Wizard/debug系。</text>
+  </g>
+
+  <text x="60" y="766" fill="#6f7a8c" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">詳細な1キーごとの対応は、この画像の下にあるMarkdown表を参照。</text>
+</svg>
