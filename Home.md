@@ -7,6 +7,7 @@ This wiki collects game-guide data, design intent, implementation policy, and cu
 ## 日本語
 
 - [攻略ガイド](Game-Guide-ja)
+- [キーボードコマンド対応表](Keyboard-Commands-ja)
 - [Rogue V5の遊べる校訂復刻](Playable-Critical-Edition-ja)
 - [校訂版アウトライン](Critical-Edition-Outline-ja)
 - [近接メッセージログ](Proximity-Message-Log-ja)

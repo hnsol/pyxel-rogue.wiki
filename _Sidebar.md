@@ -4,6 +4,7 @@
 
 ### 攻略情報
 - [攻略ガイド](Game-Guide-ja)
+- [キーボードコマンド対応表](Keyboard-Commands-ja)
 
 ### プロジェクトについて
 - [Rogue V5の遊べる校訂復刻](Playable-Critical-Edition-ja)
