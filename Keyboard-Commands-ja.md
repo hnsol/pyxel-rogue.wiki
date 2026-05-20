@@ -1,6 +1,6 @@
 # キーボードコマンド対応表
 
-Rogue 5.4.4 の原作キー、Pyxel Rogue の現在実装、ゲームパッド操作の対応表。
+Rogue 5.4.4 の原作キー、Rogue V5 on Pyxel の現在実装、ゲームパッド操作の対応表。
 
 はじめて遊ぶ場合は、まず [攻略ガイド](Game-Guide-ja) を見てください。このページは暗記用ではなく、原作キーの対応状況を確認するためのリファレンスです。
 
@@ -8,13 +8,13 @@ Rogue 5.4.4 の原作キー、Pyxel Rogue の現在実装、ゲームパッド�
 
 状態:
 
-- **実装済**: Pyxel Rogue で操作可能
+- **実装済**: Rogue V5 on Pyxel で操作可能
 - **差分あり**: 目的は近いが、原作と操作感・意味が異なる
 - **未実装**: 現時点では未対応
 
 ## Move
 
-| 分類 | 原作キー | Rogue 5.4.4 | Pyxel Rogue 現状 | Gamepad対応 | 状態 |
+| 分類 | 原作キー | Rogue 5.4.4 | Rogue V5 on Pyxel 現状 | Gamepad対応 | 状態 |
 |---|---|---|---|---|---|
 | 移動 | <kbd>h</kbd> <kbd>j</kbd> <kbd>k</kbd> <kbd>l</kbd> / 矢印 | 上下左右移動 | 実装済 | D-pad | **実装済** |
 | 斜め | <kbd>y</kbd> <kbd>u</kbd> <kbd>b</kbd> <kbd>n</kbd> | 斜め移動 | 実装済 | D-pad同時押し / Start補助 | **実装済** |
@@ -23,7 +23,7 @@ Rogue 5.4.4 の原作キー、Pyxel Rogue の現在実装、ゲームパッド�
 
 ## Basic Actions
 
-| 分類 | 原作キー | Rogue 5.4.4 | Pyxel Rogue 現状 | Gamepad対応 | 状態 |
+| 分類 | 原作キー | Rogue 5.4.4 | Rogue V5 on Pyxel 現状 | Gamepad対応 | 状態 |
 |---|---|---|---|---|---|
 | 休む | <kbd>.</kbd> | 1ターン待機 | 実装済 | A+B | **実装済** |
 | 拾う | <kbd>,</kbd> | 足元のものを拾う | 実装済 | A | **実装済** |
@@ -33,7 +33,7 @@ Rogue 5.4.4 の原作キー、Pyxel Rogue の現在実装、ゲームパッド�
 
 ## Explore / Combat
 
-| 分類 | 原作キー | Rogue 5.4.4 | Pyxel Rogue 現状 | Gamepad対応 | 状態 |
+| 分類 | 原作キー | Rogue 5.4.4 | Rogue V5 on Pyxel 現状 | Gamepad対応 | 状態 |
 |---|---|---|---|---|---|
 | 探索 | <kbd>s</kbd> | 周囲をsearch | 実装済 | Select+B / Menu Search | **実装済** |
 | 罠確認 | <kbd>^</kbd> + 方向 | 発見済み罠の種類確認 | 実装済 | Select+D-pad / Menu Trap | **実装済** |
@@ -44,7 +44,7 @@ Rogue 5.4.4 の原作キー、Pyxel Rogue の現在実装、ゲームパッド�
 
 ## Items
 
-| 分類 | 原作キー | Rogue 5.4.4 | Pyxel Rogue 現状 | Gamepad対応 | 状態 |
+| 分類 | 原作キー | Rogue 5.4.4 | Rogue V5 on Pyxel 現状 | Gamepad対応 | 状態 |
 |---|---|---|---|---|---|
 | 消耗品 | <kbd>q</kbd> <kbd>r</kbd> <kbd>e</kbd> | 飲む / 読む / 食べる | 実装済 | Menu | **実装済** |
 | 装備 | <kbd>w</kbd> <kbd>W</kbd> <kbd>T</kbd> <kbd>P</kbd> <kbd>R</kbd> | 武器 / 鎧 / 鎧を脱ぐ / 指輪 / 指輪を外す | 実装済 | Menu | **実装済** |
@@ -53,7 +53,7 @@ Rogue 5.4.4 の原作キー、Pyxel Rogue の現在実装、ゲームパッド�
 
 ## Info
 
-| 分類 | 原作キー | Rogue 5.4.4 | Pyxel Rogue 現状 | Gamepad対応 | 状態 |
+| 分類 | 原作キー | Rogue 5.4.4 | Rogue V5 on Pyxel 現状 | Gamepad対応 | 状態 |
 |---|---|---|---|---|---|
 | 一覧 | <kbd>i</kbd> | Inventory | 実装済 | Select | **実装済** |
 | 単品一覧 | <kbd>I</kbd> | Selective inventory | 実装済 | なし | **実装済** |
@@ -67,7 +67,7 @@ Rogue 5.4.4 の原作キー、Pyxel Rogue の現在実装、ゲームパッド�
 
 ## Meta / Special
 
-| 分類 | 原作キー | Rogue 5.4.4 | Pyxel Rogue 現状 | Gamepad対応 | 状態 |
+| 分類 | 原作キー | Rogue 5.4.4 | Rogue V5 on Pyxel 現状 | Gamepad対応 | 状態 |
 |---|---|---|---|---|---|
 | Options | <kbd>o</kbd> | options | Settingsを開く | Info Settings | **実装済** |
 | Quit | <kbd>Q</kbd> | 終了 | 実装済 | Menu Quit | **実装済** |
@@ -79,4 +79,4 @@ Rogue 5.4.4 の原作キー、Pyxel Rogue の現在実装、ゲームパッド�
 | Shell | <kbd>!</kbd> | shellへ抜ける | 未実装 | なし | **未実装** |
 | Wizard | <kbd>+</kbd> / Ctrl系 | Wizard/debugコマンド | 未実装 | なし | **未実装** |
 
-参照: Rogue 5.4.4 `command.c` / 付属マニュアル、Pyxel Rogue `rogue.py` / 操作ドキュメント。
+参照: Rogue 5.4.4 `command.c` / 付属マニュアル、Rogue V5 on Pyxel `rogue.py` / 操作ドキュメント。

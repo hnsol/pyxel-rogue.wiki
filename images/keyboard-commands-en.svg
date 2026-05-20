@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-  <title id="title">Pyxel Rogue keyboard command coverage map</title>
-  <desc id="desc">A coverage map showing Rogue 5.4.4 keyboard command support in Pyxel Rogue and gamepad mappings.</desc>
+  <title id="title">Rogue V5 on Pyxel keyboard command coverage map</title>
+  <desc id="desc">A coverage map showing Rogue 5.4.4 keyboard command support in Rogue V5 on Pyxel and gamepad mappings.</desc>
   <rect width="1200" height="760" fill="#101218"/>
   <rect x="28" y="28" width="1144" height="704" rx="18" fill="#181d25" stroke="#343b49" stroke-width="2"/>
 
   <text x="60" y="76" fill="#edf2fb" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="700">Rogue 5.4.4 Command Coverage</text>
-  <text x="60" y="110" fill="#a7b1c2" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">New players should start with the Game Guide. This page maps original Rogue keys to Pyxel Rogue controls.</text>
+  <text x="60" y="110" fill="#a7b1c2" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">New players should start with the Game Guide. This page maps original Rogue keys to Rogue V5 on Pyxel controls.</text>
 
   <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15">
     <circle cx="818" cy="72" r="7" fill="#73daca"/>
@@ -14,14 +14,12 @@
     <text x="934" y="77" fill="#cbd5e1">Different</text>
     <circle cx="1028" cy="72" r="7" fill="#f7768e"/>
     <text x="1044" y="77" fill="#cbd5e1">Missing</text>
-    <rect x="1116" y="61" width="38" height="22" rx="6" fill="#263342" stroke="#4a5262"/>
-    <text x="1125" y="77" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Pad</text>
   </g>
 
   <g transform="translate(60 145)" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
     <rect width="1080" height="56" rx="10" fill="#141922" stroke="#343b49"/>
     <text x="22" y="35" fill="#edf2fb" font-size="20" font-weight="700">How to read</text>
-    <text x="132" y="35" fill="#a7b1c2" font-size="16">Original category, original keys, Pyxel Rogue behavior, and gamepad substitute. See the Markdown tables below for full details.</text>
+    <text x="132" y="35" fill="#a7b1c2" font-size="16">Original category, original keys, Rogue V5 on Pyxel behavior, and gamepad substitute. See the Markdown tables below for full details.</text>
   </g>
 
   <g transform="translate(60 232)" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
@@ -29,7 +27,7 @@
     <g fill="#a7b1c2" font-size="13" font-weight="700">
       <text x="22" y="32">Category</text>
       <text x="178" y="32">Original keys</text>
-      <text x="425" y="32">Pyxel Rogue</text>
+      <text x="425" y="32">Rogue V5 on Pyxel</text>
       <text x="680" y="32">Gamepad</text>
       <text x="925" y="32">Status</text>
     </g>

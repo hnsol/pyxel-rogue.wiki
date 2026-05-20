@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-  <title id="title">Pyxel Rogue keyboard command coverage map</title>
-  <desc id="desc">A coverage map showing Rogue 5.4.4 keyboard command support in Pyxel Rogue and gamepad mappings.</desc>
+  <title id="title">Rogue V5 on Pyxel keyboard command coverage map</title>
+  <desc id="desc">A coverage map showing Rogue 5.4.4 keyboard command support in Rogue V5 on Pyxel and gamepad mappings.</desc>
   <rect width="1200" height="760" fill="#101218"/>
   <rect x="28" y="28" width="1144" height="704" rx="18" fill="#181d25" stroke="#343b49" stroke-width="2"/>
 
   <text x="60" y="76" fill="#edf2fb" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="700">Rogue 5.4.4 キー対応カバレッジ</text>
-  <text x="60" y="110" fill="#a7b1c2" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">はじめて遊ぶ人は攻略ガイドへ。このページは原作キーがPyxel Rogueでどう対応しているかを見る表です。</text>
+  <text x="60" y="110" fill="#a7b1c2" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">はじめて遊ぶ人は攻略ガイドへ。このページは原作キーがRogue V5 on Pyxelでどう対応しているかを見る表です。</text>
 
   <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15">
     <circle cx="818" cy="72" r="7" fill="#73daca"/>
@@ -14,14 +14,12 @@
     <text x="922" y="77" fill="#cbd5e1">差分あり</text>
     <circle cx="1014" cy="72" r="7" fill="#f7768e"/>
     <text x="1030" y="77" fill="#cbd5e1">未実装</text>
-    <rect x="1100" y="61" width="38" height="22" rx="6" fill="#263342" stroke="#4a5262"/>
-    <text x="1109" y="77" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Pad</text>
   </g>
 
   <g transform="translate(60 145)" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
     <rect width="1080" height="56" rx="10" fill="#141922" stroke="#343b49"/>
     <text x="22" y="35" fill="#edf2fb" font-size="20" font-weight="700">読み方</text>
-    <text x="116" y="35" fill="#a7b1c2" font-size="16">左から「原作カテゴリ」「原作キー」「Pyxel実装」「ゲームパッド代替」。詳細な1キー対応は下のMarkdown表。</text>
+    <text x="116" y="35" fill="#a7b1c2" font-size="16">左から「原作カテゴリ」「原作キー」「Rogue V5 on Pyxel」「ゲームパッド代替」。詳細な1キー対応は下のMarkdown表。</text>
   </g>
 
   <g transform="translate(60 232)" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
@@ -29,7 +27,7 @@
     <g fill="#a7b1c2" font-size="13" font-weight="700">
       <text x="22" y="32">カテゴリ</text>
       <text x="178" y="32">原作キー</text>
-      <text x="425" y="32">Pyxel Rogue</text>
+      <text x="425" y="32">Rogue V5 on Pyxel</text>
       <text x="680" y="32">Gamepad</text>
       <text x="925" y="32">状態</text>
     </g>

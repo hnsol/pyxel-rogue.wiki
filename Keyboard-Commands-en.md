@@ -1,6 +1,6 @@
 # Keyboard Command Reference
 
-This page maps original Rogue 5.4.4 keyboard commands to the current Pyxel Rogue implementation and gamepad controls.
+This page maps original Rogue 5.4.4 keyboard commands to the current Rogue V5 on Pyxel implementation and gamepad controls.
 
 If you are playing for the first time, start with the [Game Guide](Game-Guide-en). This page is a reference for original-key coverage, not a list you need to memorize.
 
@@ -8,13 +8,13 @@ If you are playing for the first time, start with the [Game Guide](Game-Guide-en
 
 Status:
 
-- **Supported**: available in Pyxel Rogue
+- **Supported**: available in Rogue V5 on Pyxel
 - **Different**: similar purpose, but different behavior or control feel
 - **Missing**: not implemented yet
 
 ## Move
 
-| Category | Original key | Rogue 5.4.4 | Pyxel Rogue | Gamepad | Status |
+| Category | Original key | Rogue 5.4.4 | Rogue V5 on Pyxel | Gamepad | Status |
 |---|---|---|---|---|---|
 | Move | <kbd>h</kbd> <kbd>j</kbd> <kbd>k</kbd> <kbd>l</kbd> / arrows | Cardinal movement | Supported | D-pad | **Supported** |
 | Diagonal | <kbd>y</kbd> <kbd>u</kbd> <kbd>b</kbd> <kbd>n</kbd> | Diagonal movement | Supported | D-pad chord / Start assist | **Supported** |
@@ -23,7 +23,7 @@ Status:
 
 ## Basic Actions
 
-| Category | Original key | Rogue 5.4.4 | Pyxel Rogue | Gamepad | Status |
+| Category | Original key | Rogue 5.4.4 | Rogue V5 on Pyxel | Gamepad | Status |
 |---|---|---|---|---|---|
 | Wait | <kbd>.</kbd> | Rest one turn | Supported | A+B | **Supported** |
 | Pick up | <kbd>,</kbd> | Pick up what you stand on | Supported | A | **Supported** |
@@ -33,7 +33,7 @@ Status:
 
 ## Explore / Combat
 
-| Category | Original key | Rogue 5.4.4 | Pyxel Rogue | Gamepad | Status |
+| Category | Original key | Rogue 5.4.4 | Rogue V5 on Pyxel | Gamepad | Status |
 |---|---|---|---|---|---|
 | Search | <kbd>s</kbd> | Search nearby squares | Supported | Select+B / Menu Search | **Supported** |
 | Trap inspect | <kbd>^</kbd> + direction | Identify a known adjacent trap | Supported | Select+D-pad / Menu Trap | **Supported** |
@@ -44,7 +44,7 @@ Status:
 
 ## Items
 
-| Category | Original key | Rogue 5.4.4 | Pyxel Rogue | Gamepad | Status |
+| Category | Original key | Rogue 5.4.4 | Rogue V5 on Pyxel | Gamepad | Status |
 |---|---|---|---|---|---|
 | Consumables | <kbd>q</kbd> <kbd>r</kbd> <kbd>e</kbd> | Quaff / read / eat | Supported | Menu | **Supported** |
 | Equipment | <kbd>w</kbd> <kbd>W</kbd> <kbd>T</kbd> <kbd>P</kbd> <kbd>R</kbd> | Wield / wear / take off / put on / remove ring | Supported | Menu | **Supported** |
@@ -53,7 +53,7 @@ Status:
 
 ## Info
 
-| Category | Original key | Rogue 5.4.4 | Pyxel Rogue | Gamepad | Status |
+| Category | Original key | Rogue 5.4.4 | Rogue V5 on Pyxel | Gamepad | Status |
 |---|---|---|---|---|---|
 | Inventory | <kbd>i</kbd> | Inventory | Supported | Select | **Supported** |
 | Single item | <kbd>I</kbd> | Selective inventory | Supported | none | **Supported** |
@@ -67,7 +67,7 @@ Status:
 
 ## Meta / Special
 
-| Category | Original key | Rogue 5.4.4 | Pyxel Rogue | Gamepad | Status |
+| Category | Original key | Rogue 5.4.4 | Rogue V5 on Pyxel | Gamepad | Status |
 |---|---|---|---|---|---|
 | Options | <kbd>o</kbd> | Options | Opens Settings | Info Settings | **Supported** |
 | Quit | <kbd>Q</kbd> | Quit | Supported | Menu Quit | **Supported** |
@@ -79,5 +79,5 @@ Status:
 | Shell | <kbd>!</kbd> | Escape to shell | Missing | none | **Missing** |
 | Wizard | <kbd>+</kbd> / Ctrl commands | Wizard/debug commands | Missing | none | **Missing** |
 
-Sources: Rogue 5.4.4 `command.c` / manual, Pyxel Rogue `rogue.py` / control documentation.
+Sources: Rogue 5.4.4 `command.c` / manual, Rogue V5 on Pyxel `rogue.py` / control documentation.
 
