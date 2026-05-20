@@ -16,6 +16,7 @@
 
 ### Game Guide
 - [Game Guide](Game-Guide-en)
+- [Keyboard Command Reference](Keyboard-Commands-en)
 
 ### About the Project
 - [A Playable Critical Edition](Playable-Critical-Edition-en)

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Pyxel Rogue keyboard command coverage map</title>
+  <desc id="desc">A coverage map showing Rogue 5.4.4 keyboard command support in Pyxel Rogue and gamepad mappings.</desc>
+  <rect width="1200" height="760" fill="#101218"/>
+  <rect x="28" y="28" width="1144" height="704" rx="18" fill="#181d25" stroke="#343b49" stroke-width="2"/>
+
+  <text x="60" y="76" fill="#edf2fb" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="700">Rogue 5.4.4 Command Coverage</text>
+  <text x="60" y="110" fill="#a7b1c2" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17">New players should start with the Game Guide. This page maps original Rogue keys to Pyxel Rogue controls.</text>
+
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15">
+    <circle cx="818" cy="72" r="7" fill="#73daca"/>
+    <text x="834" y="77" fill="#cbd5e1">Supported</text>
+    <circle cx="918" cy="72" r="7" fill="#b6a0ff"/>
+    <text x="934" y="77" fill="#cbd5e1">Different</text>
+    <circle cx="1028" cy="72" r="7" fill="#f7768e"/>
+    <text x="1044" y="77" fill="#cbd5e1">Missing</text>
+    <rect x="1116" y="61" width="38" height="22" rx="6" fill="#263342" stroke="#4a5262"/>
+    <text x="1125" y="77" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Pad</text>
+  </g>
+
+  <g transform="translate(60 145)" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect width="1080" height="56" rx="10" fill="#141922" stroke="#343b49"/>
+    <text x="22" y="35" fill="#edf2fb" font-size="20" font-weight="700">How to read</text>
+    <text x="132" y="35" fill="#a7b1c2" font-size="16">Original category, original keys, Pyxel Rogue behavior, and gamepad substitute. See the Markdown tables below for full details.</text>
+  </g>
+
+  <g transform="translate(60 232)" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect width="1080" height="350" rx="12" fill="#202633" stroke="#343b49"/>
+    <g fill="#a7b1c2" font-size="13" font-weight="700">
+      <text x="22" y="32">Category</text>
+      <text x="178" y="32">Original keys</text>
+      <text x="425" y="32">Pyxel Rogue</text>
+      <text x="680" y="32">Gamepad</text>
+      <text x="925" y="32">Status</text>
+    </g>
+    <line x1="0" y1="48" x2="1080" y2="48" stroke="#343b49"/>
+
+    <g font-size="16">
+      <g transform="translate(0 50)">
+        <rect x="0" y="0" width="1080" height="36" fill="#181d25"/>
+        <text x="22" y="24" fill="#edf2fb" font-weight="700">Move</text>
+        <text x="178" y="24" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">h j k l / y u b n</text>
+        <text x="425" y="24" fill="#cbd5e1">cardinal / diagonal movement</text>
+        <text x="680" y="24" fill="#cbd5e1">D-pad / Start assist</text>
+        <circle cx="940" cy="18" r="7" fill="#73daca"/><text x="958" y="24" fill="#73daca" font-weight="700">Supported</text>
+      </g>
+      <g transform="translate(0 86)">
+        <text x="22" y="24" fill="#edf2fb" font-weight="700">Run</text>
+        <text x="178" y="24" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">HJKL / Ctrl+dir</text>
+        <text x="425" y="24" fill="#cbd5e1">approximated as Dash</text>
+        <text x="680" y="24" fill="#cbd5e1">hold B + D-pad</text>
+        <circle cx="940" cy="18" r="7" fill="#b6a0ff"/><text x="958" y="24" fill="#b6a0ff" font-weight="700">Different</text>
+      </g>
+      <g transform="translate(0 122)">
+        <rect x="0" y="0" width="1080" height="36" fill="#181d25"/>
+        <text x="22" y="24" fill="#edf2fb" font-weight="700">Basic</text>
+        <text x="178" y="24" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">. , &gt; &lt;</text>
+        <text x="425" y="24" fill="#cbd5e1">wait, pick up, stairs</text>
+        <text x="680" y="24" fill="#cbd5e1">A / A+B</text>
+        <circle cx="940" cy="18" r="7" fill="#73daca"/><text x="958" y="24" fill="#73daca" font-weight="700">Supported</text>
+      </g>
+      <g transform="translate(0 158)">
+        <text x="22" y="24" fill="#edf2fb" font-weight="700">Explore</text>
+        <text x="178" y="24" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">s ^ t z f m</text>
+        <text x="425" y="24" fill="#cbd5e1">search, trap, throw, zap, fight</text>
+        <text x="680" y="24" fill="#cbd5e1">Select chords / Menu</text>
+        <circle cx="940" cy="18" r="7" fill="#73daca"/><text x="958" y="24" fill="#73daca" font-weight="700">Supported</text>
+      </g>
+      <g transform="translate(0 194)">
+        <rect x="0" y="0" width="1080" height="36" fill="#181d25"/>
+        <text x="22" y="24" fill="#edf2fb" font-weight="700">Items</text>
+        <text x="178" y="24" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">q r e w W T P R d c</text>
+        <text x="425" y="24" fill="#cbd5e1">items, equipment, naming</text>
+        <text x="680" y="24" fill="#cbd5e1">Action Menu</text>
+        <circle cx="940" cy="18" r="7" fill="#73daca"/><text x="958" y="24" fill="#73daca" font-weight="700">Supported</text>
+      </g>
+      <g transform="translate(0 230)">
+        <text x="22" y="24" fill="#edf2fb" font-weight="700">Info</text>
+        <text x="178" y="24" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">i I D ? / @ ] = )</text>
+        <text x="425" y="24" fill="#cbd5e1">inventory, help, identify</text>
+        <text x="680" y="24" fill="#cbd5e1">Select / Log / Help</text>
+        <circle cx="940" cy="18" r="7" fill="#73daca"/><text x="958" y="24" fill="#73daca" font-weight="700">Supported</text>
+      </g>
+      <g transform="translate(0 266)">
+        <rect x="0" y="0" width="1080" height="36" fill="#181d25"/>
+        <text x="22" y="24" fill="#edf2fb" font-weight="700">Meta</text>
+        <text x="178" y="24" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">o Q a 0-9 Esc</text>
+        <text x="425" y="24" fill="#cbd5e1">settings, quit, repeat, count</text>
+        <text x="680" y="24" fill="#cbd5e1">Menu / B</text>
+        <circle cx="940" cy="18" r="7" fill="#73daca"/><text x="958" y="24" fill="#73daca" font-weight="700">Supported</text>
+      </g>
+      <g transform="translate(0 302)">
+        <text x="22" y="24" fill="#edf2fb" font-weight="700">Special</text>
+        <text x="178" y="24" fill="#f0c674" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">S ! Wizard</text>
+        <text x="425" y="24" fill="#cbd5e1">save, shell, debug</text>
+        <text x="680" y="24" fill="#cbd5e1">none</text>
+        <circle cx="940" cy="18" r="7" fill="#f7768e"/><text x="958" y="24" fill="#f7768e" font-weight="700">Missing</text>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(60 620)" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect width="1080" height="72" rx="12" fill="#141922" stroke="#343b49"/>
+    <text x="24" y="30" fill="#edf2fb" font-size="20" font-weight="700">Key differences</text>
+    <text x="160" y="30" fill="#b6a0ff" font-size="16" font-weight="700">Ctrl+direction</text>
+    <text x="274" y="30" fill="#a7b1c2" font-size="16">is approximated by Dash.</text>
+    <text x="470" y="30" fill="#b6a0ff" font-size="16" font-weight="700">Space</text>
+    <text x="526" y="30" fill="#a7b1c2" font-size="16">is diagonal assist.</text>
+    <text x="690" y="30" fill="#f7768e" font-size="16" font-weight="700">S / ! / Wizard</text>
+    <text x="810" y="30" fill="#a7b1c2" font-size="16">are missing.</text>
+    <text x="24" y="56" fill="#6f7a8c" font-size="14">For Rogue veterans this is an implementation checklist; for newcomers it explains what the original-key table is about.</text>
+  </g>
+</svg>

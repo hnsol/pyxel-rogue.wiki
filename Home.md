@@ -16,6 +16,7 @@ This wiki collects game-guide data, design intent, implementation policy, and cu
 ## English
 
 - [Game Guide](Game-Guide-en)
+- [Keyboard Command Reference](Keyboard-Commands-en)
 - [A Playable Critical Edition](Playable-Critical-Edition-en)
 - [Critical Edition Outline](Critical-Edition-Outline-en)
 - [Proximity Message Log](Proximity-Message-Log-en)
